@@ -1,0 +1,196 @@
+# Video Template Studio · 영상 템플릿 스튜디오
+
+인스타 릴스와 CapCut에서 **직접 열어 확인한** 영상 편집 템플릿 11건을 용도·편집 툴·필요한 클립 수로 골라 보고,
+촬영 팁과 DM 키워드까지 한 화면에서 확인하는 개인용 템플릿 카탈로그입니다.
+내가 발견한 템플릿은 폼으로 추가해 이 브라우저에 쌓아 둘 수 있고, JSON으로 PC↔휴대폰 사이를 옮길 수 있습니다.
+
+`index.html`을 브라우저로 열면 바로 동작합니다. 빌드·서버·계정이 필요 없는 정적 웹앱입니다.
+
+---
+
+## 1. 실행
+
+| 방법 | 설명 |
+| --- | --- |
+| 파일 열기 | `index.html` 더블클릭 (크롬·엣지·사파리 모두 동작) |
+| 로컬 서버 | `python3 -m http.server 8000` → `http://localhost:8000/` |
+| 배포 | 저장소 루트를 그대로 Vercel·GitHub Pages·Cloudflare Pages에 올리면 됩니다 (정적 사이트) |
+
+`localStorage`를 쓰므로 파일로 열든 서버로 열든 동작은 같습니다. 다만 **열었던 주소(경로)마다 저장소가 따로** 생기므로,
+파일 경로를 바꾸면 이전에 담아 둔 목록이 보이지 않습니다. 그럴 때는 **JSON 내보내기 → 가져오기**로 옮기세요.
+
+---
+
+## 2. 화면 구성
+
+1. **히어로** — 수록 건수·크리에이터 수·툴 수 요약, 키워드 검색, 필름 스트립(실제 표지 4컷)
+2. **카탈로그** — 용도/분위기 탭, 편집 툴, 클립 수 칩, 크리에이터·정렬, 저장함만 보기
+   - 카드마다 실제 표지 이미지, 편집 툴 배지, 필요 클립 수(또는 **미기재**), 길이, 용도 태그, 게시일
+   - 필터·정렬·검색을 바꾸면 목록 상단으로 스크롤이 돌아갑니다
+3. **내 템플릿** — 추가 / 수정 / 삭제(2단계 확인), JSON 내보내기 / 가져오기
+4. **수록 기준** — 이 카탈로그가 지키는 규칙 4가지
+
+다크/라이트는 우측 상단 해·달 버튼으로 전환하며 선택이 저장됩니다(첫 방문 시 기기 설정을 따름).
+
+### 상세 모달
+
+표지 · 제목 · 크리에이터 · 필요 클립 · 길이 · 비율 · 게시일 · 확인일 · 반응 수와 함께,
+
+* 템플릿 특징 요약
+* 추천 촬영·편집 팁(김비서 제안)
+* **DM 요청 키워드 복사** (예: `TEMPLATE`)
+* **원문(인스타 릴스) 열기**, **CapCut 템플릿 링크 열기**(있을 때만)
+* **저장함 담기 / 수정(수록본은 오버라이드로 저장)**
+
+---
+
+## 3. 수록 템플릿 11건 (2026-11-27 직접 확인)
+
+표의 값은 원문 페이지에서 확인한 값입니다. 확인할 수 없는 값은 비워 두고 화면에서 **미기재**로 표시합니다.
+길이는 릴스 플레이어에서 측정한 재생 길이(초)이며, CapCut 항목(9~11번)은 템플릿 페이지에 표시된 클립 수·길이를 그대로 옮겼습니다.
+
+| # | 템플릿 | 크리에이터 | 툴 | 클립 | 길이 | 게시일 | 출처 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | HAPPY BIRTHDAY BABY | @srm.template | CapCut | 16 | 24.2초 | 2026-11-26 | [릴스](https://www.instagram.com/reel/DgNTGEXhFwN/) |
+| 2 | MINI VLOG | @srm.template | CapCut | 17 | 20.8초 | 2026-11-25 | [릴스](https://www.instagram.com/reel/DgKpYC2BLPX/) |
+| 3 | CINEMA VLOG | @srm.template | CapCut | 17 | 19.9초 | 2026-11-23 | [릴스](https://www.instagram.com/reel/DgFBXhXBbRM/) |
+| 4 | DAILY VLOG | @srm.template | CapCut | 17 | 16.7초 | 2026-11-20 | [릴스](https://www.instagram.com/reel/Df98X7yBLXS/) |
+| 5 | 2026 RECAP | @srm.template | CapCut | 20 | 22.8초 | 2026-11-19 | [릴스](https://www.instagram.com/reel/Df7JEuahYp2/) |
+| 6 | BIRTHDAY CINEMATIC | @srm.template | CapCut | 22 | 23.8초 | 2026-11-18 | [릴스](https://www.instagram.com/reel/Df4vk56BLQV/) |
+| 7 | THANK YOU 2026 | @srm.template | CapCut | 18 | 29.7초 | 2026-11-16 | [릴스](https://www.instagram.com/reel/DfzM9KQSJG_/) |
+| 8 | WEDDING TEASER | @srm.template | CapCut | 11 | 16.2초 | 2026-11-14 | [릴스](https://www.instagram.com/reel/DfuIspQB-78/) |
+| 9 | 2 Pics | @Po | CapCut | 2 | 20초 | 미기재 | [CapCut](https://www.capcut.com/ko-kr/template-detail/fyp-foryou-transisi-protrend-popo-hrtz/7414762620689108242) |
+| 10 | Good slowmo | @AS Templates _AR_ | CapCut | 1 | 18초 | 미기재 | [CapCut](https://www.capcut.com/ko-kr/template-detail/aestheticvideos-foryou-fyp-viraltiktok-trending/7563625123031371061) |
+| 11 | Snow tuyết rơi | @An Way | CapCut | 1 | 25초 | 미기재 | [CapCut](https://www.capcut.com/ko-kr/template-detail/snow-tuyetroi-topcreator-procreator-eoy24/7437071865727814973) |
+
+* 1~8번의 DM 키워드는 모두 `TEMPLATE`입니다(원문 안내 문구 그대로).
+* 9~11번은 CapCut 템플릿 페이지가 원문이므로 **CapCut 템플릿 링크 열기** 버튼이 그 주소로 연결됩니다.
+* 반응 수(좋아요·댓글 / CapCut 사용 수)는 확인 시점 값이며 상세 모달에만 표시합니다.
+
+### 편집 툴 필터가 CapCut 하나인 이유
+
+`Instagram Edits/Reels` · `VLLO` · `기타` 칸은 **0건**으로 표시됩니다. 실제로 확인한 템플릿이 모두 CapCut 기반이기 때문이며,
+확인되지 않은 항목을 채우지 않았습니다. 앱에서 템플릿을 추가할 때 툴을 고르면 그 칸이 채워집니다.
+
+---
+
+## 4. 내 템플릿 추가 · JSON 스키마
+
+추가 폼에서 입력한 값은 아래 JSON으로 저장됩니다. 필드 이름을 그대로 두면 나중에 노션 `Second Brain` 데이터베이스나
+다른 도구로 옮길 때 매핑이 쉽습니다.
+
+```json
+{
+  "id": "mine-mabc1234",
+  "title": "겨울 산책 감성 템플릿",
+  "creator": { "handle": "@kusari", "name": "kusari", "platform": "custom" },
+  "purposes": ["daily"],
+  "tool": "vllo",
+  "clipCount": 9,
+  "durationSec": 18,
+  "aspect": "9:16",
+  "sourceUrl": "https://www.instagram.com/reel/…",
+  "capcutUrl": null,
+  "dmKeyword": "TEMPLATE",
+  "thumbnail": "https://…/cover.jpg",
+  "summary": "특징 메모",
+  "tips": ["첫 줄 팁", "둘째 줄 팁"],
+  "tags": [],
+  "stats": null,
+  "publishedAt": null,
+  "verifiedAt": "2026-11-27",
+  "origin": "user"
+}
+```
+
+| 필드 | 값 |
+| --- | --- |
+| `purposes` | `celebration` · `travel` · `cinematic` · `daily` · `transition` |
+| `tool` | `capcut` · `reels` · `vllo` · `other` |
+| `clipCount` / `durationSec` | 숫자 또는 `null`(모르면 비움 → 화면에 미기재) |
+| `thumbnail` | `https://…` 주소 또는 `assets/…` 경로. 없으면 클립 프리뷰 카드로 표시 |
+
+### 백업 파일 형식
+
+내보내기 파일은 아래 묶음입니다. 다른 기기에서 **가져오기**하면 id 기준으로 새 항목은 추가, 같은 항목은 갱신됩니다.
+
+```json
+{ "schema": "video-template-studio", "schemaVersion": 1, "exportedAt": "…",
+  "templates": [ … ], "favorites": ["id", …], "overrides": { "id": { … } }, "hidden": ["id", …] }
+```
+
+### 저장 키(localStorage)
+
+| 키 | 내용 |
+| --- | --- |
+| `vts.mine.v1` | 내가 추가한 템플릿 |
+| `vts.favs.v1` | 저장함(즐겨찾기) id 목록 |
+| `vts.overrides.v1` | 수록본을 수정했을 때의 덮어쓰기 값 |
+| `vts.hidden.v1` | 수록본을 목록에서 숨긴 id |
+| `vts.theme.v1` | light / dark |
+
+서버로 아무것도 보내지 않습니다. 브라우저 저장소를 지우면 목록도 사라지므로, 중요한 목록은 JSON으로 백업하세요.
+
+---
+
+## 5. 파일 구조
+
+```
+video-template-studio/
+├── index.html          화면 구조
+├── style.css           디자인 토큰·레이아웃·다크 모드·반응형
+├── app.js              필터·검색·정렬, 상세 모달, CRUD, JSON 백업
+├── data/templates.js   수록 데이터 11건 (window.VTS_SEED)
+├── assets/thumbs/      원문 표지 이미지 11장 (540×960, 약 20~140KB)
+├── assets/fonts/       Gowun 세리프 웹폰트 (한글 포함, OFL)
+├── og-image.png        공유 카드 1200×630
+└── qa/                 Playwright 검증 스크립트·결과·스크린샷
+```
+
+수록 항목을 늘리려면 `data/templates.js`의 `templates` 배열에 같은 형식으로 한 건을 더하고,
+표지 이미지를 `assets/thumbs/`에 넣으면 카드·필터·크리에이터 목록·통계가 자동으로 갱신됩니다.
+
+---
+
+## 6. Playwright 실측 검증 (2026-11-27)
+
+데스크톱 1280×800 / 모바일 390×844에서 실제 클릭·입력으로 확인했습니다. 결과 원본은 `qa/report.json`(저장소 포함), 화면 캡처는 작업 폴더의 `qa/*.png`에 있습니다.
+
+| 항목 | 결과 |
+| --- | --- |
+| 콘솔 에러 · 페이지 예외 | **0건** (데스크톱·모바일) |
+| 수록 카드 렌더 | 11건 |
+| 용도 필터 `생일/기념일` | 3건 (HAPPY BIRTHDAY BABY · BIRTHDAY CINEMATIC · WEDDING TEASER) |
+| 편집 툴 `CapCut` | 11건 |
+| 클립 수 `다량(13컷+)` | 7건 |
+| 검색 `vlog` | 3건 (MINI · CINEMA · DAILY VLOG) |
+| 검색 결과 없음 → 빈 상태 | 표시됨 |
+| 상세 모달 열기/닫기 | 정상, 1번 카드 = HAPPY BIRTHDAY BABY, 팁·DM 복사 버튼 표시 |
+| 즐겨찾기 담기 → 저장함만 보기 | 1건 |
+| 필터 변경 시 스크롤 복원 | 1600px → 456px(카탈로그 상단) 일치 |
+| 템플릿 추가 → 목록 반영 | 12건, 내 템플릿 1건, `VLLO` 필터 1건 |
+| 수정 | 제목 변경 반영 |
+| 삭제(2단계 확인) | 확인 대화상자 표시 후 11건으로 복귀 |
+| JSON 내보내기 | 파일 생성, `templates` 1건 |
+| JSON 가져오기 | 다시 12건으로 복원 |
+| 다크 모드 전환 | `data-theme="dark"` 적용 |
+| 이미지 로드 | 15/15 (모바일 포함) |
+| 가로 넘침 | 데스크톱 1280/1280px, 모바일 390/390px → **0px** |
+| 모바일 카드 그리드 | 2열, 상세 모달 폭 353px(화면 390px 안에 들어옴) |
+
+검증 스크립트: `qa/run_qa.py` (실행: `python3 qa/run_qa.py`)
+
+---
+
+## 7. 알아 둘 것
+
+* **표지는 크리에이터의 원문 이미지**입니다. 템플릿을 알아보기 쉽게 하려고 원문 표지(img)를 그대로 저장했습니다.
+  공개 배포·상업적 이용 시에는 각 크리에이터의 이용 조건을 확인하고, 필요하면 표지를 비우세요(클립 프리뷰 카드로 대체됩니다).
+* **템플릿 파일은 담겨 있지 않습니다.** 사용은 원문 안내(댓글 키워드 → DM 링크, CapCut 페이지의 ‘이 템플릿 사용’)를 따릅니다.
+* CapCut 표지 이미지 주소는 서명이 붙은 CDN 주소라 시간이 지나면 열리지 않을 수 있습니다. 그래서 표지는 내려받아 저장했습니다.
+* 인스타 릴스의 클립 수·길이는 크리에이터가 설명에 적은 값과 실제 재생 길이입니다. 적혀 있지 않은 값은 **미기재**로 남겼습니다.
+* 개인정보를 다루지 않습니다. 계정·서버·추적 스크립트가 없습니다.
+
+---
+
+2026-11-27 · 김비서 제작 · 외부 라이브러리 없는 정적 웹앱

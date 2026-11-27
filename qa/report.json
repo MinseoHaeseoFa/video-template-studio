@@ -1,0 +1,95 @@
+{
+ "desktop": {
+  "initialCards": 11,
+  "resultCount": "수록 11건",
+  "heroStats": "수록 템플릿\n11\n크리에이터\n4\n편집 툴\n1\n내 템플릿\n0",
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280
+  },
+  "images": {
+   "total": 15,
+   "loaded": 15
+  },
+  "filter_celebration": 3,
+  "filter_capcut": 11,
+  "filter_many": 7,
+  "search_vlog": 3,
+  "emptyVisible": true,
+  "detailOpen": true,
+  "detailTitle": "HAPPY BIRTHDAY BABY",
+  "detailFacts": "필요 클립 | 16컷 | 길이 | 24초 | 화면 비율 | 9:16 | 편집 툴 | CapCut | 게시일 | 2026-11-26 | 확인일 | 2026-11-27",
+  "detailHasTips": true,
+  "detailHasDmCopy": true,
+  "detailClosed": true,
+  "savedCount": "1",
+  "favOnlyCards": 1,
+  "scrollBefore": 1600,
+  "scrollAfter": 456,
+  "catalogTop": 456,
+  "scrollResetOk": true,
+  "formOpen": true,
+  "formClosedAfterSave": true,
+  "formError": null,
+  "afterAddCards": 12,
+  "mineStatus": "내 템플릿 1건 · 이 브라우저에만 저장됩니다.",
+  "mineRows": 1,
+  "vlloFilter": 1,
+  "editedTitle": [
+   "겨울 산책 감성 템플릿 (수정)"
+  ],
+  "exportFile": "export-test.json",
+  "exportKeys": [
+   "exportedAt",
+   "favorites",
+   "hidden",
+   "overrides",
+   "schema",
+   "schemaVersion",
+   "templates"
+  ],
+  "exportTemplates": 1,
+  "confirmVisible": true,
+  "cardsBeforeConfirm": 12,
+  "afterDeleteCards": 11,
+  "mineRowsAfterDelete": 0,
+  "afterImportCards": 12,
+  "afterImportMine": 1,
+  "theme": "dark",
+  "cleanCards": 11,
+  "finalMine": 0,
+  "localStorageKeys": [
+   "vts.mine.v1",
+   "vts.overrides.v1",
+   "vts.hidden.v1",
+   "vts.theme.v1",
+   "vts.favs.v1"
+  ]
+ },
+ "mobile": {
+  "cards": 11,
+  "overflow": {
+   "sw": 390,
+   "cw": 390
+  },
+  "gridCols": 2,
+  "images": {
+   "total": 15,
+   "loaded": 15
+  },
+  "filter_celebration": 3,
+  "detailOpen": true,
+  "detailBox": {
+   "l": 19,
+   "r": 372,
+   "w": 353,
+   "h": 743
+  },
+  "formOpen": true,
+  "overflowAfter": {
+   "sw": 390,
+   "cw": 390
+  }
+ },
+ "errors": []
+}
