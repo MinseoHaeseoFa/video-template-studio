@@ -500,7 +500,7 @@
 
     $("#detailBody").innerHTML =
       '<div class="detail-grid">' +
-        '<div class="detail-visual"' + (thumb ? ' style="background-image:url(' + "'" + esc(thumb) + "'" + ')"' : "") + ">" +
+        '<div class="detail-visual">' +
           (thumb ? '<img src="' + esc(thumb) + '" alt="' + esc(t.title) + ' 표지">' : previewHtml(t)) + "</div>" +
         '<div class="detail-main">' +
           '<div class="detail-top"><div class="detail-heading">' +
