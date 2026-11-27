@@ -1,0 +1,281 @@
+{
+ "url": "https://video-template-studio-six.vercel.app/",
+ "desktop": {
+  "cards": 60,
+  "statTotal": "60",
+  "heroCount": "60",
+  "resultCount": "수록 60건",
+  "statCreators": "6",
+  "heroChips": [
+   "수록 템플릿",
+   "크리에이터",
+   "내 템플릿"
+  ],
+  "heroLead": "맨 앞에는 CapCut 공식 템플릿 탐색기를 두었고, 이어서 인스타 릴스와 CapCut에서 직접 열어 확인한 영상 편집 템플릿만 담았습니다. 화면 비율·용도·필요한 클립 수로 골라 보고, 촬영 팁과 DM 키워드까지 한 화면에서 확인하세요. 내가 발견한 템플릿은 직접 추가해 이 브라우저에 쌓아 둘 수 있습니다.",
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "diff": 0
+  },
+  "purposeChips": [
+   "전체 60",
+   "여행/브이로그 21",
+   "생일/기념일 3",
+   "시네마틱 36",
+   "일상/감성 34",
+   "릴스/쇼츠 전환 3"
+  ],
+  "aspectChips": [
+   "전체 60",
+   "세로 9:16 17",
+   "가로 16:9 41",
+   "정방형 1:1 1"
+  ],
+  "clipChips": [
+   "전체 60",
+   "소량 (1~5컷) 4",
+   "중량 (6~12컷) 3",
+   "다량 (13컷+) 52"
+  ],
+  "metaDescription": "CapCut 공식 템플릿 탐색기와 인스타 릴스·CapCut에서 직접 확인한 영상 편집 템플릿 59건, 모두 60건(그중 @justcreate_1 39건 · @srm.template CapCut 16건)을 세로 9:16 / 가로 16:9 화면 비율과 용도·클립 수로 골라 보고, 내가 찾은 편집 템플릿을 직접 추가해 관리하는 개인용 영상 편집 템플릿 카탈로그.",
+  "ui": {
+   "toolChips": false,
+   "creatorSelect": false,
+   "sortSelect": false,
+   "statTools": false,
+   "filterLabels": [
+    "용도 · 분위기",
+    "화면 비율",
+    "클립 수"
+   ],
+   "controlsBox": {
+    "x": 24,
+    "y": 708,
+    "w": 1232,
+    "h": 236
+   },
+   "topRowBox": {
+    "x": 43,
+    "y": 725,
+    "w": 1194,
+    "h": 48
+   },
+   "favToggleBox": {
+    "x": 43,
+    "y": 733,
+    "w": 128,
+    "h": 22
+   },
+   "resetBtnBox": {
+    "x": 185,
+    "y": 725,
+    "w": 92,
+    "h": 38
+   },
+   "purposeRowBox": {
+    "x": 149,
+    "y": 781,
+    "w": 705,
+    "h": 37
+   },
+   "firstCardId": "official-capcut-explorer",
+   "firstCardTitle": "CapCut 공식 템플릿 탐색기",
+   "firstCardPills": [
+    "템플릿 허브",
+    "로그인 후 열림"
+   ],
+   "firstCardBadges": [
+    "CapCut",
+    "공식"
+   ],
+   "firstCardTags": [
+    "공식 사이트"
+   ],
+   "firstHubClass": "tpl is-hub"
+  },
+  "hub_detail": {
+   "title": "CapCut 공식 템플릿 탐색기",
+   "kicker": "공식 사이트 · 템플릿 허브",
+   "facts": "성격 | CapCut 공식 템플릿 탐색기 | 분류 | 소셜 · 홀리데이 · 캘린더 · 기념일 · 레코드 · 이펙트 · 산업 · 비즈니스 | 이용 | CapCut 계정 로그인 후 열림 | 확인일 | 2026-11-28",
+   "note": "이 카드는 템플릿 한 건이 아니라 CapCut이 운영하는 공식 템플릿 사이트를 가리킵니다. 카드 표지는 2026-11-28에 CapCut 공식 템플릿 페이지(capcut.com/ko-kr/template)를 열어 캡처한 화면입니다. 원문 주소(template-explorer)는 로그인하지 않은 상태에서 열면 CapCut 첫 화면으로 넘어갑니다.",
+   "primaryHref": "https://www.capcut.com/template-explorer?enter_from=page_header&from_page=work_space",
+   "primaryText": "CapCut 공식 템플릿 탐색기 열기",
+   "sourceText": "출처 · https://www.capcut.com/template-explorer?enter_from=page_header&from_page=work_space",
+   "overflow": {
+    "sw": 1280,
+    "cw": 1280,
+    "diff": 0
+   }
+  },
+  "purpose_celebration": 3,
+  "purpose_celebration_ids": [
+   "srmc-02",
+   "srmc-05",
+   "srmc-08"
+  ],
+  "afterReset_cards": 60,
+  "afterReset_firstId": "official-capcut-explorer",
+  "favToggleChecked": true,
+  "favOnly_cards": 1,
+  "favToggleUnchecked": false,
+  "search_official": [
+   "official-capcut-explorer"
+  ],
+  "images": {
+   "total": 65,
+   "loaded": 65,
+   "broken": []
+  },
+  "thumbs": {
+   "count": 60,
+   "unique": 60
+  },
+  "overflowAfterScroll": {
+   "sw": 1280,
+   "cw": 1280,
+   "diff": 0
+  }
+ },
+ "mobile": {
+  "cards": 60,
+  "statTotal": "60",
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "diff": 0
+  },
+  "gridCols": 2,
+  "ui": {
+   "toolChips": false,
+   "creatorSelect": false,
+   "sortSelect": false,
+   "statTools": false,
+   "filterLabels": [
+    "용도 · 분위기",
+    "화면 비율",
+    "클립 수"
+   ],
+   "controlsBox": {
+    "x": 18,
+    "y": 874,
+    "w": 354,
+    "h": 468
+   },
+   "topRowBox": {
+    "x": 32,
+    "y": 888,
+    "w": 326,
+    "h": 43
+   },
+   "favToggleBox": {
+    "x": 32,
+    "y": 894,
+    "w": 128,
+    "h": 22
+   },
+   "resetBtnBox": {
+    "x": 170,
+    "y": 888,
+    "w": 87,
+    "h": 35
+   },
+   "purposeRowBox": {
+    "x": 32,
+    "y": 965,
+    "w": 326,
+    "h": 120
+   },
+   "firstCardId": "official-capcut-explorer",
+   "firstCardTitle": "CapCut 공식 템플릿 탐색기",
+   "firstCardPills": [
+    "템플릿 허브",
+    "로그인 후 열림"
+   ],
+   "firstCardBadges": [
+    "CapCut",
+    "공식"
+   ],
+   "firstCardTags": [
+    "공식 사이트"
+   ],
+   "firstHubClass": "tpl is-hub"
+  },
+  "ui_catalog": {
+   "toolChips": false,
+   "creatorSelect": false,
+   "sortSelect": false,
+   "statTools": false,
+   "filterLabels": [
+    "용도 · 분위기",
+    "화면 비율",
+    "클립 수"
+   ],
+   "controlsBox": {
+    "x": 18,
+    "y": 282,
+    "w": 354,
+    "h": 468
+   },
+   "topRowBox": {
+    "x": 32,
+    "y": 296,
+    "w": 326,
+    "h": 43
+   },
+   "favToggleBox": {
+    "x": 32,
+    "y": 302,
+    "w": 128,
+    "h": 22
+   },
+   "resetBtnBox": {
+    "x": 170,
+    "y": 296,
+    "w": 87,
+    "h": 35
+   },
+   "purposeRowBox": {
+    "x": 32,
+    "y": 373,
+    "w": 326,
+    "h": 120
+   },
+   "firstCardId": "official-capcut-explorer",
+   "firstCardTitle": "CapCut 공식 템플릿 탐색기",
+   "firstCardPills": [
+    "템플릿 허브",
+    "로그인 후 열림"
+   ],
+   "firstCardBadges": [
+    "CapCut",
+    "공식"
+   ],
+   "firstCardTags": [
+    "공식 사이트"
+   ],
+   "firstHubClass": "tpl is-hub"
+  },
+  "images": {
+   "total": 64,
+   "loaded": 64,
+   "broken": []
+  },
+  "overflowAfterScroll": {
+   "sw": 390,
+   "cw": 390,
+   "diff": 0
+  },
+  "hub_detail_title": "CapCut 공식 템플릿 탐색기",
+  "hub_detail_primaryText": "CapCut 공식 템플릿 탐색기 열기",
+  "overflowWithDetail": {
+   "sw": 390,
+   "cw": 390,
+   "diff": 0
+  },
+  "detailModalOverflow": {
+   "sw": 351,
+   "cw": 351
+  }
+ },
+ "errors": []
+}

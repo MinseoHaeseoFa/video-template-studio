@@ -311,7 +311,7 @@
         '<div class="tpl-tags">' + tags + "</div>" +
         '<div class="tpl-foot">' +
           "<span>" + esc(toolLabel(t.tool)) + "</span>" +
-          '<span class="tpl-date">' + esc(isHub ? "공식 사이트" : (t.publishedAt ? t.publishedAt + " 게시" : "게시일 미기재")) + "</span>" +
+          '<span class="tpl-date">' + esc(isHub ? "capcut.com" : (t.publishedAt ? t.publishedAt + " 게시" : "게시일 미기재")) + "</span>" +
         "</div>" +
       "</div></article>";
   }
