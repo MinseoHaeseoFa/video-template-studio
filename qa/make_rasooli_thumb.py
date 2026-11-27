@@ -2,8 +2,10 @@
 """rasooliarts 릴스 허브 카드 표지(600×750) 생성.
 
 원본: browser/rasooliarts-reels-2026-11-28-005421.png (1920×993, 2026-11-28 직접 접속 캡처)
-위에서부터 ① 상단 여백(카드 배지가 프로필을 가리지 않도록) ② 프로필(아바타·이름·게시물/팔로워/팔로우·
-소개·바이오 링크·하이라이트) ③ 릴스 3컷(영상 + CapCut 타임라인) ④ 릴스 5컷 한 줄 순으로 쌓는다.
+
+카드 좌상단에 CapCut·허브 배지가 얹히므로, 배지가 앉는 위쪽 띠에는 릴스 화면을 깔고
+그 아래에 프로필(아바타·이름·게시물/팔로워/팔로우·소개·바이오 링크·하이라이트)을,
+맨 아래에 릴스 5컷 타임라인 한 줄을 둔다. 모바일 카드(폭 165px)에서도 배지가 이름을 가리지 않는다.
 """
 from pathlib import Path
 from PIL import Image, ImageEnhance, ImageFilter
@@ -13,16 +15,15 @@ SRC = ROOT.parent.parent / "browser" / "rasooliarts-reels-2026-11-28-005421.png"
 OUT = ROOT / "assets" / "thumbs" / "rasooliarts-reels.jpg"
 
 W, H = 600, 750
-TOP_PAD = 50       # 카드 좌상단 CapCut·허브 배지가 앉는 자리
-GAP = 10
+GAP = 12
 
 src = Image.open(SRC).convert("RGB")
 
-# (crop box, target height) — 캡처 좌표
+# (crop box, target height) — 캡처 좌표. 오른쪽 메시지 버튼(x≈1618~)은 잘라낸다.
 PLAN = [
-    ((590, 25, 1305, 382), 296),    # 프로필
-    ((822, 500, 1600, 960), 329),   # 릴스 3~5 (영상 + CapCut 타임라인 + 조회수) — 오른쪽 메시지 버튼은 잘라냄
-    ((245, 500, 1600, 634), 55),    # 릴스 5컷 한 줄
+    ((1100, 500, 1600, 696), 210),   # 위 띠: 릴스 4·5번 화면(배지가 앉는 자리)
+    ((590, 25, 1305, 382), 300),     # 프로필
+    ((245, 500, 1600, 960), 195),    # 릴스 5컷 타임라인 한 줄
 ]
 
 
@@ -31,11 +32,12 @@ def band(box, height):
     scale = max(W / crop.width, height / crop.height)
     resized = crop.resize((round(crop.width * scale), round(crop.height * scale)), Image.LANCZOS)
     left = (resized.width - W) // 2
-    return resized.crop((left, 0, left + W, height))
+    top = (resized.height - height) // 2
+    return resized.crop((left, top, left + W, top + height))
 
 
 blocks = [band(box, h) for box, h in PLAN]
-total = TOP_PAD + sum(b.height for b in blocks) + GAP * (len(blocks) - 1)
+total = sum(b.height for b in blocks) + GAP * (len(blocks) - 1)
 assert total <= H, total
 
 # 배경: 같은 캡처를 흐리게 깔아 남는 여백을 채운다
@@ -45,7 +47,7 @@ if backdrop.height < H:
 backdrop = backdrop.crop((0, 0, W, H)).filter(ImageFilter.GaussianBlur(26))
 canvas = ImageEnhance.Brightness(backdrop).enhance(0.38)
 
-y = TOP_PAD + max(0, (H - total) // 2)
+y = max(0, (H - total) // 2)
 for img in blocks:
     canvas.paste(img, (0, y))
     y += img.height + GAP
