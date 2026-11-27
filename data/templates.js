@@ -6,9 +6,12 @@
    페이지에 들어가 구조화 데이터(templateDetail)에서 값을 읽었습니다. 확인하지 못한 값은 null 로 두고 화면에서 "미기재"로
    표시합니다. 추정값을 넣지 마세요.
 
-   수록 59건 = @justcreate_1 39건 + @srm.template CapCut 16건 + @srm.template 릴스 1건
-   (MINI VLOG) + 다른 크리에이터 3건. 2026-11-27 밤에 이름이 겹치던 인스타 릴스 7건을
+   수록 60건 = 맨 앞의 CapCut 공식 템플릿 탐색기 1건(허브 카드) + 템플릿 59건
+   (…@justcreate_1 39건 + @srm.template CapCut 16건 + @srm.template 릴스 1건
+   (MINI VLOG) + 다른 크리에이터 3건). 2026-11-27 밤에 이름이 겹치던 인스타 릴스 7건을
    정리해, 같은 이름의 CapCut 직결 항목(srmc-*)만 남겼습니다.
+   2026-11-28에 맨 앞에 공식 CapCut 템플릿 탐색기 허브 카드를 넣었습니다
+   (kind: "hub" · pinned: true → 어떤 정렬에서도 목록 맨 앞에 고정).
 
    필드
    - id            고유 id (영문 소문자·하이픈)
@@ -37,6 +40,10 @@
    - publishedAt   게시일 · 모르면 null
    - verifiedAt    확인일
    - origin        "seed"
+   - kind          "hub" — 단일 템플릿이 아니라 사이트·허브를 가리키는 카드 (없으면 일반 템플릿)
+   - pinned        true — 정렬과 상관없이 목록 맨 앞에 고정
+   - kicker        상세 모달 제목 위 작은 갈래 표기 · 없으면 purposes로 채움
+   - openLabel     상세 모달의 원문 열기 버튼 문구 · 없으면 툴/플랫폼에 맞춰 자동
    ============================================================ */
 window.VTS_SEED = {
   schemaVersion: 1,
@@ -44,9 +51,39 @@ window.VTS_SEED = {
   studio: {
     name: "Video Template Studio",
     nameKo: "영상 편집 템플릿 스튜디오",
-    note: "수록된 59건은 모두 2026-11-27에 원문 페이지를 직접 열어 제목·클립 수·길이를 확인한 공개 템플릿입니다. 그중 39건은 @justcreate_1이 lnk.bio에 공개한 CapCut 템플릿(PORTRAIT 13 · LANDSCAPE 26), 16건은 @srm.template의 CapCut 템플릿(가로 16:9)입니다."
+    note: "맨 앞의 카드는 CapCut이 운영하는 공식 템플릿 탐색기(허브)입니다. 이어지는 59건은 모두 2026-11-27에 원문 페이지를 직접 열어 제목·클립 수·길이를 확인한 공개 템플릿으로, 그중 39건은 @justcreate_1이 lnk.bio에 공개한 CapCut 템플릿(PORTRAIT 13 · LANDSCAPE 26), 16건은 @srm.template의 CapCut 템플릿(가로 16:9)입니다."
   },
   templates: [
+    {
+      id: "official-capcut-explorer",
+      title: "CapCut 공식 템플릿 탐색기",
+      kicker: "공식 사이트 · 템플릿 허브",
+      kind: "hub",
+      pinned: true,
+      openLabel: "CapCut 공식 템플릿 탐색기 열기",
+      creator: { handle: "@CapCut", name: "CapCut", platform: "capcut" },
+      purposes: [],
+      tool: "capcut",
+      clipCount: null,
+      durationSec: null,
+      aspect: null,
+      sourceUrl: "https://www.capcut.com/template-explorer?enter_from=page_header&from_page=work_space",
+      capcutUrl: null,
+      dmKeyword: null,
+      thumbnail: "assets/thumbs/capcut-official.jpg",
+      note: "이 카드는 템플릿 한 건이 아니라 CapCut이 운영하는 공식 템플릿 사이트를 가리킵니다. 카드 표지는 2026-11-28에 CapCut 공식 템플릿 페이지(capcut.com/ko-kr/template)를 열어 캡처한 화면입니다. 원문 주소(template-explorer)는 로그인하지 않은 상태에서 열면 CapCut 첫 화면으로 넘어갑니다.",
+      summary: "CapCut이 직접 운영하는 공식 템플릿 탐색기입니다. 템플릿을 소셜 · 홀리데이 · 캘린더 · 기념일 · 레코드 · 이펙트 · 산업 · 비즈니스로 나눠 보여 주고, 인기 템플릿과 크리에이터별 모음을 한 화면에서 훑을 수 있습니다. 마음에 드는 템플릿을 고르면 CapCut 편집 화면에서 바로 이어집니다.",
+      tips: [
+        "로그인하지 않은 브라우저로 열면 CapCut 첫 화면으로 넘어갑니다(2026-11-28 확인). CapCut 계정으로 로그인한 뒤 여는 주소입니다.",
+        "카테고리(소셜·캘린더·기념일 등)로 먼저 좁힌 다음 이름으로 찾으면 원하는 템플릿에 빨리 닿습니다.",
+        "여기서 고른 템플릿은 이 카탈로그의 ‘내 템플릿’에 제목과 링크로 적어 두면 다음에 다시 찾지 않아도 됩니다."
+      ],
+      tags: ["#capcut", "#공식", "#templateexplorer", "#무료"],
+      stats: null,
+      publishedAt: null,
+      verifiedAt: "2026-11-28",
+      origin: "seed"
+    },
     {
       id: "srm-mini-vlog",
       title: "MINI VLOG",

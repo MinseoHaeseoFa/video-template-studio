@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>영상 편집 템플릿 스튜디오 · 릴스·CapCut 편집 템플릿 카탈로그</title>
-<meta name="description" content="인스타 릴스·CapCut에서 직접 확인한 영상 편집 템플릿 59건(그중 @justcreate_1 39건 · @srm.template CapCut 16건)을 세로 9:16 / 가로 16:9 화면 비율과 용도·편집 툴·클립 수로 골라 보고, 내가 찾은 편집 템플릿을 직접 추가해 관리하는 개인용 영상 편집 템플릿 카탈로그.">
+<meta name="description" content="CapCut 공식 템플릿 탐색기와 인스타 릴스·CapCut에서 직접 확인한 영상 편집 템플릿 59건, 모두 60건(그중 @justcreate_1 39건 · @srm.template CapCut 16건)을 세로 9:16 / 가로 16:9 화면 비율과 용도·클립 수로 골라 보고, 내가 찾은 편집 템플릿을 직접 추가해 관리하는 개인용 영상 편집 템플릿 카탈로그.">
 <meta name="theme-color" content="#f4efe6">
 <link rel="canonical" href="https://video-template-studio-six.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="영상 편집 템플릿 스튜디오">
 <meta property="og:title" content="영상 편집 템플릿 스튜디오 · 릴스·CapCut 편집 템플릿 카탈로그">
-<meta property="og:description" content="직접 확인한 영상 편집 템플릿을 용도·편집 툴·클립 수로 골라 보고, 내 편집 템플릿을 추가해 관리하는 카탈로그.">
+<meta property="og:description" content="직접 확인한 영상 편집 템플릿과 CapCut 공식 템플릿 탐색기를 용도·화면 비율·클립 수로 골라 보고, 내 편집 템플릿을 추가해 관리하는 카탈로그.">
 <meta property="og:url" content="https://video-template-studio-six.vercel.app/">
 <meta property="og:image" content="https://video-template-studio-six.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -69,12 +69,11 @@
   <section class="hero" aria-labelledby="heroTitle">
     <div class="hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow">CURATED TEMPLATES · <span id="heroCount">59</span> VERIFIED</p>
+        <p class="eyebrow">CURATED TEMPLATES · <span id="heroCount">60</span> VERIFIED</p>
         <h1 id="heroTitle">마음에 든 영상 편집 템플릿을,<br><span class="accent">한 곳에 모아 둡니다.</span></h1>
         <p class="lead">
-          인스타 릴스와 CapCut에서 <b>직접 열어 확인한</b> 영상 편집 템플릿만 담았습니다.
-          그중 39건은 <b>@justcreate_1</b>이 lnk.bio에 공개한 CapCut 템플릿, 16건은 <b>@srm.template</b>의 CapCut 템플릿(가로 16:9)으로, 화면 비율로 세로·가로를 나눠 볼 수 있습니다.
-          화면 비율·용도·편집 툴·필요한 클립 수로 골라 보고, 촬영 팁과 DM 키워드까지 한 화면에서 확인하세요.
+          맨 앞에는 <b>CapCut 공식 템플릿 탐색기</b>를 두었고, 이어서 인스타 릴스와 CapCut에서 <b>직접 열어 확인한</b> 영상 편집 템플릿만 담았습니다.
+          화면 비율·용도·필요한 클립 수로 골라 보고, 촬영 팁과 DM 키워드까지 한 화면에서 확인하세요.
           내가 발견한 템플릿은 직접 추가해 이 브라우저에 쌓아 둘 수 있습니다.
         </p>
 
@@ -87,7 +86,6 @@
         <ul class="hero-chips" aria-label="요약">
           <li><span>수록 템플릿</span><b id="statTotal">–</b></li>
           <li><span>크리에이터</span><b id="statCreators">–</b></li>
-          <li><span>편집 툴</span><b id="statTools">–</b></li>
           <li><span>내 템플릿</span><b id="statMine">0</b></li>
         </ul>
       </div>
@@ -109,20 +107,22 @@
     <header class="sec-head">
       <p class="kicker">01 / 카탈로그</p>
       <h2 id="catalogTitle">어떤 영상을 편집할까요?</h2>
-      <p class="sec-lead">용도와 분위기를 먼저 고르고, 쓰는 편집 앱과 필요한 클립 수로 좁혀 보세요. 카드를 누르면 촬영·편집 팁과 원문 링크가 열립니다.</p>
+      <p class="sec-lead">용도와 분위기, 화면 비율, 필요한 클립 수로 좁혀 보세요. 카드를 누르면 촬영·편집 팁과 원문 링크가 열립니다.</p>
     </header>
 
     <div class="controls" role="group" aria-label="템플릿 필터">
-      <div class="filter-row">
-        <p class="filter-label">용도 · 분위기</p>
-        <div class="chips" id="purposeTabs" role="tablist" aria-label="용도 선택">
-          <!-- JS -->
-        </div>
+      <div class="filter-row filter-row-top">
+        <label class="switch" title="저장한 템플릿만 보기">
+          <input type="checkbox" id="favToggle">
+          <span class="switch-track" aria-hidden="true"></span>
+          <span class="switch-label">저장함만 보기</span>
+        </label>
+        <button type="button" class="btn btn-ghost btn-sm" id="resetFilters">필터 초기화</button>
       </div>
 
       <div class="filter-row">
-        <p class="filter-label">편집 툴</p>
-        <div class="chips" id="toolChips" aria-label="편집 툴 선택">
+        <p class="filter-label">용도 · 분위기</p>
+        <div class="chips" id="purposeTabs" role="tablist" aria-label="용도 선택">
           <!-- JS -->
         </div>
       </div>
@@ -139,31 +139,6 @@
         <div class="chips" id="clipChips" aria-label="클립 수 선택">
           <!-- JS -->
         </div>
-      </div>
-
-      <div class="filter-row filter-row-sub">
-        <div class="field">
-          <label for="creatorSelect">크리에이터</label>
-          <select id="creatorSelect"><option value="">전체</option></select>
-        </div>
-        <div class="field">
-          <label for="sortSelect">정렬</label>
-          <select id="sortSelect">
-            <option value="verified">확인일 최신</option>
-            <option value="used">사용 많은 순</option>
-            <option value="clips-asc">클립 적은 순</option>
-            <option value="clips-desc">클립 많은 순</option>
-            <option value="short">길이 짧은 순</option>
-            <option value="long">길이 긴 순</option>
-            <option value="title">이름순</option>
-          </select>
-        </div>
-        <label class="switch" title="저장한 템플릿만 보기">
-          <input type="checkbox" id="favToggle">
-          <span class="switch-track" aria-hidden="true"></span>
-          <span class="switch-label">저장함만 보기</span>
-        </label>
-        <button type="button" class="btn btn-ghost btn-sm" id="resetFilters">필터 초기화</button>
       </div>
     </div>
 
@@ -218,7 +193,7 @@
     <div class="about-grid">
       <div class="about-card">
         <h3>직접 확인한 것만</h3>
-        <p>수록된 59건은 모두 2026-11-27에 원문 페이지를 열어 제목·크리에이터·클립 수·길이를 확인했습니다. 확인하지 못한 값(게시일 등)은 비워 두고 <b>미기재</b>로 표시합니다.<br><br>
+        <p>맨 앞의 <b>CapCut 공식 템플릿 탐색기</b> 카드는 2026-11-28에 직접 열어 확인한 공식 사이트입니다. 이어지는 59건은 모두 2026-11-27에 원문 페이지를 열어 제목·크리에이터·클립 수·길이를 확인했습니다. 확인하지 못한 값(게시일 등)은 비워 두고 <b>미기재</b>로 표시합니다.<br><br>
         그중 39건은 lnk.bio/justcreate의 PORTRAIT 13건(1P~13P)과 LANDSCAPE 26건(1L~26L)이며, 각 CapCut 템플릿 페이지에서 클립 수·길이·화면 비율을 직접 읽어 옮겼습니다. 목록에는 LANDSCAPE로 올라와 있지만 실제 화면 비율이 1:1인 21L처럼, 표기와 실제가 다른 건은 실제 값으로 적었습니다. 16건은 @srm.template의 CapCut 템플릿으로 모두 가로 16:9이고, 1건은 같은 크리에이터의 세로 릴스입니다. 이름이 겹치던 인스타 릴스 7건은 CapCut 직결 항목 하나씩만 남기고 정리했습니다.</p>
       </div>
       <div class="about-card">

@@ -56,13 +56,10 @@
 
   var state = {
     purposes: "all",
-    tool: "all",
     aspect: "all",
     clip: "all",
-    creator: "",
     query: "",
-    favOnly: false,
-    sort: "verified"
+    favOnly: false
   };
 
   var mine = load(LS.mine, []);
@@ -176,13 +173,11 @@
 
   function matches(t) {
     if (state.purposes !== "all" && (t.purposes || []).indexOf(state.purposes) === -1) return false;
-    if (state.tool !== "all" && t.tool !== state.tool) return false;
     if (state.aspect !== "all" && t.aspect !== state.aspect) return false;
     if (state.clip !== "all") {
       var bucket = clipBucketKey(t.clipCount === null || t.clipCount === undefined ? null : Number(t.clipCount));
       if (bucket !== state.clip) return false;
     }
-    if (state.creator && (t.creator && t.creator.handle) !== state.creator) return false;
     if (state.favOnly && favs.indexOf(t.id) === -1) return false;
     if (state.query) {
       var hay = [
@@ -199,46 +194,23 @@
   function sortList(list) {
     var arr = list.slice();
     var byTitle = function (a, b) { return String(a.title).localeCompare(String(b.title), "ko"); };
-    var val = function (v) { return v === null || v === undefined ? null : Number(v); };
-    switch (state.sort) {
-      case "clips-asc":
-        arr.sort(function (a, b) { var x = val(a.clipCount), y = val(b.clipCount);
-          if (x === null) return 1; if (y === null) return -1; if (x !== y) return x - y; return byTitle(a, b); });
-        break;
-      case "clips-desc":
-        arr.sort(function (a, b) { var x = val(a.clipCount), y = val(b.clipCount);
-          if (x === null) return 1; if (y === null) return -1; if (x !== y) return y - x; return byTitle(a, b); });
-        break;
-      case "short":
-        arr.sort(function (a, b) { var x = val(a.durationSec), y = val(b.durationSec);
-          if (x === null) return 1; if (y === null) return -1; if (x !== y) return x - y; return byTitle(a, b); });
-        break;
-      case "long":
-        arr.sort(function (a, b) { var x = val(a.durationSec), y = val(b.durationSec);
-          if (x === null) return 1; if (y === null) return -1; if (x !== y) return y - x; return byTitle(a, b); });
-        break;
-      case "used":
-        arr.sort(function (a, b) {
-          var x = val(a.usageCount), y = val(b.usageCount);
-          if (x === null) return 1; if (y === null) return -1;
-          if (x !== y) return y - x; return byTitle(a, b);
-        });
-        break;
-      case "title":
-        arr.sort(byTitle);
-        break;
-      default:
-        arr.sort(function (a, b) {
-          var da = a.publishedAt || "";
-          var db = b.publishedAt || "";
-          if (!da && !db) return byTitle(a, b);
-          if (!da) return 1;
-          if (!db) return -1;
-          if (da !== db) return String(db).localeCompare(String(da));
-          return byTitle(a, b);
-        });
-    }
-    return arr;
+    /* 기본 순서: 확인일 최신 → 같은 날짜면 이름순 */
+    arr.sort(function (a, b) {
+      var da = a.verifiedAt || "";
+      var db = b.verifiedAt || "";
+      if (da !== db) return String(db).localeCompare(String(da));
+      var pa = a.publishedAt || "";
+      var pb = b.publishedAt || "";
+      if (!pa && !pb) return byTitle(a, b);
+      if (!pa) return 1;
+      if (!pb) return -1;
+      if (pa !== pb) return String(pb).localeCompare(String(pa));
+      return byTitle(a, b);
+    });
+    /* 허브·공식 사이트 카드는 목록 맨 앞에 고정합니다. */
+    var pinned = arr.filter(function (t) { return t.pinned; });
+    var rest = arr.filter(function (t) { return !t.pinned; });
+    return pinned.concat(rest);
   }
 
   /* ---------------- rendering: filters ---------------- */
@@ -258,11 +230,6 @@
       return chipHtml(p.key, p.label, state.purposes === p.key, n, "data-purpose");
     }).join("");
 
-    $("#toolChips").innerHTML = TOOLS.map(function (t) {
-      var n = t.key === "all" ? list.length : list.filter(function (x) { return x.tool === t.key; }).length;
-      return chipHtml(t.key, t.label, state.tool === t.key, n, "data-tool");
-    }).join("");
-
     var aspects = ASPECT_ORDER.filter(function (a) {
       return list.some(function (t) { return t.aspect === a; });
     });
@@ -280,30 +247,14 @@
       return chipHtml(b.key, b.label, state.clip === b.key, n, "data-clip");
     }).join("");
 
-    var sel = $("#creatorSelect");
-    var counts = {};
-    list.forEach(function (t) {
-      var h = (t.creator && t.creator.handle) || "미기재";
-      counts[h] = (counts[h] || 0) + 1;
-    });
-    var handles = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b); });
-    sel.innerHTML = '<option value="">전체 (' + list.length + ")</option>" + handles.map(function (h) {
-      return '<option value="' + esc(h) + '">' + esc(h) + " (" + counts[h] + ")</option>";
-    }).join("");
-    sel.value = handles.indexOf(state.creator) !== -1 ? state.creator : "";
-    if (!sel.value) state.creator = "";
-
     $("#favToggle").checked = state.favOnly;
-    $("#sortSelect").value = state.sort;
     $("#searchInput").value = state.query;
     $("#searchClear").hidden = !state.query;
 
     $("#statTotal").textContent = list.length;
     var creators = {};
-    var tools = {};
-    list.forEach(function (t) { creators[(t.creator && t.creator.handle) || "-"] = 1; tools[t.tool] = 1; });
+    list.forEach(function (t) { creators[(t.creator && t.creator.handle) || "-"] = 1; });
     $("#statCreators").textContent = Object.keys(creators).length;
-    $("#statTools").textContent = Object.keys(tools).length;
     $("#statMine").textContent = mine.length;
     $("#heroCount").textContent = list.length;
     $("#savedCount").textContent = favs.length;
@@ -327,20 +278,28 @@
 
   function cardHtml(t) {
     var isFav = favs.indexOf(t.id) !== -1;
-    var clips = (t.clipCount === null || t.clipCount === undefined)
-      ? '<span class="pill is-empty">클립 미기재</span>'
-      : '<span class="pill">' + esc(t.clipCount) + "컷</span>";
+    var isHub = t.kind === "hub";
+    var clips = isHub
+      ? '<span class="pill">템플릿 허브</span>'
+      : (t.clipCount === null || t.clipCount === undefined)
+        ? '<span class="pill is-empty">클립 미기재</span>'
+        : '<span class="pill">' + esc(t.clipCount) + "컷</span>";
     var dur = fmtDuration(t.durationSec);
-    var durHtml = dur ? '<span class="pill">' + esc(dur) + "</span>" : '<span class="pill is-empty">길이 미기재</span>';
+    var durHtml = isHub
+      ? '<span class="pill is-empty">로그인 후 열림</span>'
+      : dur ? '<span class="pill">' + esc(dur) + "</span>" : '<span class="pill is-empty">길이 미기재</span>';
     var tags = (t.purposes || []).slice(0, 2).map(function (p) {
       return '<span class="tag">' + esc(purposeLabel(p)) + "</span>";
     }).join("");
+    if (isHub) tags = '<span class="tag tag-official">공식 사이트</span>' + tags;
     if (t.origin === "user") tags += '<span class="tag mine-badge">내 템플릿</span>';
 
-    return '<article class="tpl" data-id="' + esc(t.id) + '">' +
+    return '<article class="tpl' + (isHub ? " is-hub" : "") + '" data-id="' + esc(t.id) + '">' +
       '<div class="tpl-thumb">' +
         '<span class="badge-tool">' + esc(toolLabel(t.tool)) + "</span>" +
-        (t.aspect ? '<span class="badge-aspect">' + esc(t.aspect) + "</span>" : "") +
+        (isHub
+          ? '<span class="badge-aspect badge-official">공식</span>'
+          : (t.aspect ? '<span class="badge-aspect">' + esc(t.aspect) + "</span>" : "")) +
         '<button type="button" class="fav-btn" aria-pressed="' + (isFav ? "true" : "false") + '" data-fav="' + esc(t.id) + '" aria-label="' + (isFav ? "저장함에서 빼기" : "저장함에 담기") + '">' + heartSvg(isFav) + "</button>" +
         thumbHtml(t) +
         '<div class="thumb-meta">' + clips + durHtml + "</div>" +
@@ -352,7 +311,7 @@
         '<div class="tpl-tags">' + tags + "</div>" +
         '<div class="tpl-foot">' +
           "<span>" + esc(toolLabel(t.tool)) + "</span>" +
-          '<span class="tpl-date">' + esc(t.publishedAt ? t.publishedAt + " 게시" : "게시일 미기재") + "</span>" +
+          '<span class="tpl-date">' + esc(isHub ? "공식 사이트" : (t.publishedAt ? t.publishedAt + " 게시" : "게시일 미기재")) + "</span>" +
         "</div>" +
       "</div></article>";
   }
@@ -464,14 +423,22 @@
     var thumb = safeUrl(t.thumbnail);
     var dur = fmtDuration(t.durationSec);
 
-    var facts = [
-      factHtml("필요 클립", t.clipCount === null || t.clipCount === undefined ? null : t.clipCount + "컷"),
-      factHtml("길이", dur),
-      factHtml("화면 비율", t.aspect || null),
-      factHtml("편집 툴", toolLabel(t.tool)),
-      factHtml("게시일", t.publishedAt || null),
-      factHtml("확인일", t.verifiedAt || null)
-    ].join("");
+    var isHub = t.kind === "hub";
+    var facts = isHub
+      ? [
+          factHtml("성격", "CapCut 공식 템플릿 탐색기"),
+          factHtml("분류", "소셜 · 홀리데이 · 캘린더 · 기념일 · 레코드 · 이펙트 · 산업 · 비즈니스"),
+          factHtml("이용", "CapCut 계정 로그인 후 열림"),
+          factHtml("확인일", t.verifiedAt || null)
+        ].join("")
+      : [
+          factHtml("필요 클립", t.clipCount === null || t.clipCount === undefined ? null : t.clipCount + "컷"),
+          factHtml("길이", dur),
+          factHtml("화면 비율", t.aspect || null),
+          factHtml("편집 툴", toolLabel(t.tool)),
+          factHtml("게시일", t.publishedAt || null),
+          factHtml("확인일", t.verifiedAt || null)
+        ].join("");
 
     var tips = (t.tips || []).map(function (tip) { return "<li>" + esc(tip) + "</li>"; }).join("");
     var tags = (t.tags || []).map(function (tag) { return '<span class="tag">' + esc(tag) + "</span>"; }).join("");
@@ -480,7 +447,7 @@
     var actions = "";
     if (src) {
       actions += '<a class="btn btn-ink" href="' + esc(src) + '" target="_blank" rel="noopener noreferrer">' +
-        (t.creator && t.creator.platform === "capcut" ? "CapCut 템플릿 페이지 열기" : "원문(인스타 릴스) 열기") + "</a>";
+        esc(t.openLabel || ((t.creator && t.creator.platform === "capcut") ? "CapCut 템플릿 페이지 열기" : "원문(인스타 릴스) 열기")) + "</a>";
     }
     if (cap && cap !== src) {
       actions += '<a class="btn btn-ghost" href="' + esc(cap) + '" target="_blank" rel="noopener noreferrer">CapCut 템플릿 링크 열기</a>';
@@ -504,7 +471,7 @@
           (thumb ? '<img src="' + esc(thumb) + '" alt="' + esc(t.title) + ' 표지">' : previewHtml(t)) + "</div>" +
         '<div class="detail-main">' +
           '<div class="detail-top"><div class="detail-heading">' +
-            '<p class="kicker">' + esc((t.purposes || []).map(purposeLabel).join(" · ") || "템플릿") + "</p>" +
+            '<p class="kicker">' + esc(t.kicker || (t.purposes || []).map(purposeLabel).join(" · ") || "템플릿") + "</p>" +
             "<h2 id=\"detailTitle\">" + esc(t.title) + "</h2>" +
             '<p class="detail-creator"><b>' + esc((t.creator && t.creator.handle) || "크리에이터 미기재") + "</b> · " +
               esc(toolLabel(t.tool)) + "</p>" +
@@ -804,12 +771,6 @@
         renderFilters(); renderGrid(); settleScroll();
         return;
       }
-      el = ev.target.closest("[data-tool]");
-      if (el) {
-        state.tool = el.getAttribute("data-tool");
-        renderFilters(); renderGrid(); settleScroll();
-        return;
-      }
       el = ev.target.closest("[data-clip]");
       if (el) {
         state.clip = el.getAttribute("data-clip");
@@ -861,19 +822,13 @@
       $("#searchInput").focus();
     });
 
-    $("#creatorSelect").addEventListener("change", function () {
-      state.creator = this.value; renderFilters(); renderGrid(); settleScroll();
-    });
-    $("#sortSelect").addEventListener("change", function () {
-      state.sort = this.value; renderGrid(); settleScroll();
-    });
     $("#favToggle").addEventListener("change", function () {
       state.favOnly = this.checked; renderGrid(); settleScroll();
     });
 
     function resetFilters() {
-      state.purposes = "all"; state.tool = "all"; state.aspect = "all"; state.clip = "all";
-      state.creator = ""; state.query = ""; state.favOnly = false; state.sort = "verified";
+      state.purposes = "all"; state.aspect = "all"; state.clip = "all";
+      state.query = ""; state.favOnly = false;
       renderFilters(); renderGrid(); settleScroll();
       toast("필터를 초기화했습니다.");
     }
