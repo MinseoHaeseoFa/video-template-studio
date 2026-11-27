@@ -1,8 +1,8 @@
 # Video Template Studio · 영상 편집 템플릿 스튜디오
 
-인스타 릴스와 CapCut에서 **직접 열어 확인한** 영상 편집 템플릿 66건을 화면 비율(세로 9:16 · 가로 16:9)·용도·편집 툴·필요한 클립 수로 골라 보고,
+인스타 릴스와 CapCut에서 **직접 열어 확인한** 영상 편집 템플릿 59건을 화면 비율(세로 9:16 · 가로 16:9)·용도·편집 툴·필요한 클립 수로 골라 보고,
 촬영 팁과 DM 키워드까지 한 화면에서 확인하는 개인용 영상 편집 템플릿 카탈로그입니다.
-66건 중 39건은 **@justcreate_1**(`lnk.bio/justcreate`), 16건은 **@srm.template**의 CapCut 템플릿입니다.
+59건 중 39건은 **@justcreate_1**(`lnk.bio/justcreate`), 16건은 **@srm.template**의 CapCut 템플릿, 1건은 같은 크리에이터의 릴스, 나머지 3건은 다른 크리에이터의 CapCut 템플릿입니다.
 
 라이브: <https://video-template-studio-six.vercel.app/> · 쿠사리 빌리지 `창작 골목` 입주 사이트
 내가 발견한 템플릿은 폼으로 추가해 이 브라우저에 쌓아 둘 수 있고, JSON으로 PC↔휴대폰 사이를 옮길 수 있습니다.
@@ -47,27 +47,21 @@
 
 ---
 
-## 3. 수록 템플릿 66건 (2026-11-27 직접 확인)
+## 3. 수록 템플릿 59건 (2026-11-27 직접 확인)
 
 표의 값은 원문 페이지에서 확인한 값입니다. 확인할 수 없는 값은 비워 두고 화면에서 **미기재**로 표시합니다.
-길이는 릴스 플레이어에서 측정한 재생 길이(초)이며, CapCut 항목(9~11번)은 템플릿 페이지에 표시된 클립 수·길이를 그대로 옮겼습니다.
+길이는 릴스 플레이어에서 측정한 재생 길이(초)이며, CapCut 항목(2~4번)은 템플릿 페이지에 표시된 클립 수·길이를 그대로 옮겼습니다.
 
 | # | 템플릿 | 크리에이터 | 툴 | 클립 | 길이 | 게시일 | 출처 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | HAPPY BIRTHDAY BABY | @srm.template | CapCut | 16 | 24.2초 | 2026-11-26 | [릴스](https://www.instagram.com/reel/DgNTGEXhFwN/) |
-| 2 | MINI VLOG | @srm.template | CapCut | 17 | 20.8초 | 2026-11-25 | [릴스](https://www.instagram.com/reel/DgKpYC2BLPX/) |
-| 3 | CINEMA VLOG | @srm.template | CapCut | 17 | 19.9초 | 2026-11-23 | [릴스](https://www.instagram.com/reel/DgFBXhXBbRM/) |
-| 4 | DAILY VLOG | @srm.template | CapCut | 17 | 16.7초 | 2026-11-20 | [릴스](https://www.instagram.com/reel/Df98X7yBLXS/) |
-| 5 | 2026 RECAP | @srm.template | CapCut | 20 | 22.8초 | 2026-11-19 | [릴스](https://www.instagram.com/reel/Df7JEuahYp2/) |
-| 6 | BIRTHDAY CINEMATIC | @srm.template | CapCut | 22 | 23.8초 | 2026-11-18 | [릴스](https://www.instagram.com/reel/Df4vk56BLQV/) |
-| 7 | THANK YOU 2026 | @srm.template | CapCut | 18 | 29.7초 | 2026-11-16 | [릴스](https://www.instagram.com/reel/DfzM9KQSJG_/) |
-| 8 | WEDDING TEASER | @srm.template | CapCut | 11 | 16.2초 | 2026-11-14 | [릴스](https://www.instagram.com/reel/DfuIspQB-78/) |
-| 9 | 2 Pics | @Po | CapCut | 2 | 20초 | 미기재 | [CapCut](https://www.capcut.com/ko-kr/template-detail/fyp-foryou-transisi-protrend-popo-hrtz/7414762620689108242) |
-| 10 | Good slowmo | @AS Templates _AR_ | CapCut | 1 | 18초 | 미기재 | [CapCut](https://www.capcut.com/ko-kr/template-detail/aestheticvideos-foryou-fyp-viraltiktok-trending/7563625123031371061) |
-| 11 | Snow tuyết rơi | @An Way | CapCut | 1 | 25초 | 미기재 | [CapCut](https://www.capcut.com/ko-kr/template-detail/snow-tuyetroi-topcreator-procreator-eoy24/7437071865727814973) |
+| 1 | MINI VLOG | @srm.template | CapCut | 17 | 20.8초 | 2026-11-25 | [릴스](https://www.instagram.com/reel/DgKpYC2BLPX/) |
+| 2 | 2 Pics | @Po | CapCut | 2 | 20초 | 미기재 | [CapCut](https://www.capcut.com/ko-kr/template-detail/fyp-foryou-transisi-protrend-popo-hrtz/7414762620689108242) |
+| 3 | Good slowmo | @AS Templates _AR_ | CapCut | 1 | 18초 | 미기재 | [CapCut](https://www.capcut.com/ko-kr/template-detail/aestheticvideos-foryou-fyp-viraltiktok-trending/7563625123031371061) |
+| 4 | Snow tuyết rơi | @An Way | CapCut | 1 | 25초 | 미기재 | [CapCut](https://www.capcut.com/ko-kr/template-detail/snow-tuyetroi-topcreator-procreator-eoy24/7437071865727814973) |
 
-* 1~8번의 DM 키워드는 모두 `TEMPLATE`입니다(원문 안내 문구 그대로).
-* 9~11번은 CapCut 템플릿 페이지가 원문이므로 **CapCut 템플릿 링크 열기** 버튼이 그 주소로 연결됩니다.
+* 1번(MINI VLOG)의 DM 키워드는 `TEMPLATE`입니다(원문 안내 문구 그대로).
+* 2~4번은 CapCut 템플릿 페이지가 원문이므로 **CapCut 템플릿 링크 열기** 버튼이 그 주소로 연결됩니다.
+* 이 표에서 빠진 HAPPY BIRTHDAY BABY · CINEMA VLOG · DAILY VLOG · 2026 RECAP · BIRTHDAY CINEMATIC · THANK YOU 2026 · WEDDING TEASER 7건(인스타 릴스 9:16)은 아래 3-3의 같은 이름 CapCut 항목과 이름이 겹쳐 2026-11-27 밤에 목록에서 덜어 냈습니다. 원문 링크는 각 CapCut 항목의 `sourceUrl`과 같습니다.
 * 반응 수(좋아요·댓글 / CapCut 사용 수)는 확인 시점 값이며 상세 모달에만 표시합니다.
 
 ### 3-2. @justcreate_1 — 세로 13건(P) + 가로 26건(L) = 39건
@@ -124,10 +118,11 @@
 ### 3-3. @srm.template — CapCut 템플릿 16건 (모두 가로 16:9)
 
 대표님이 주신 `template-detail` 주소 16개를 직접 열어 값이 있는 페이지만 수록했습니다(16개 모두 정상).
-이미 수록된 11건과 `template_id`가 겹치는 건은 없습니다.
-다만 2026 RECAP · HAPPY BIRTHDAY BABY · CINEMA VLOG · DAILY VLOG · BIRTHDAY CINEMATIC · THANK YOU 2026 · WEDDING TEASER
-7건은 **이름이 같은 인스타 릴스 항목(9:16)이 이미 수록되어 있습니다.** 둘은 화면 비율·클립 수가 달라 별도 항목으로 두고,
-CapCut 쪽 상세 화면에 “같은 이름의 인스타 릴스 항목이 따로 있습니다”라는 안내를 넣었습니다(예: HAPPY BIRTHDAY BABY는 릴스 16컷 · CapCut 39컷).
+이미 수록된 항목과 `template_id`가 겹치는 건은 없습니다.
+2026 RECAP · HAPPY BIRTHDAY BABY · CINEMA VLOG · DAILY VLOG · BIRTHDAY CINEMATIC · THANK YOU 2026 · WEDDING TEASER
+7건은 **이름이 같은 인스타 릴스 항목(9:16)이 함께 수록되어 있었습니다.** 2026-11-27 밤에 그 릴스 항목을 목록에서 덜어 내고
+CapCut 직결 항목(`srmc-*`) 하나씩만 남겼습니다. 상세 화면에 있던 “같은 이름의 인스타 릴스 항목이 따로 있습니다” 안내도 함께 지웠습니다.
+GOODBYE 2026(6·9번)과 TRAVEL VLOG(12·13번)는 CapCut 안에서도 이름이 같지만 `template_id`·클립 수·구성이 다른 별개 템플릿이라 둘 다 둡니다.
 
 | # | 템플릿 (CapCut 표기) | 클립 | 길이 | 비율 | CapCut 사용 | 링크 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -221,8 +216,8 @@ video-template-studio/
 ├── index.html          화면 구조
 ├── style.css           디자인 토큰·레이아웃·다크 모드·반응형
 ├── app.js              필터·검색·정렬, 상세 모달, CRUD, JSON 백업
-├── data/templates.js   수록 데이터 66건 (window.VTS_SEED)
-├── assets/thumbs/      원문 표지 이미지 66장 (4:5 카드용 600×750, 약 7~100KB)
+├── data/templates.js   수록 데이터 59건 (window.VTS_SEED)
+├── assets/thumbs/      원문 표지 이미지 59장 (4:5 카드용 600×750, 약 7~100KB)
 ├── assets/fonts/       Gowun 세리프 웹폰트 (한글 포함, OFL)
 ├── og-image.png        공유 카드 1200×630
 └── qa/                 Playwright 검증 스크립트·결과·스크린샷
@@ -297,7 +292,7 @@ video-template-studio/
 * 인스타 릴스의 클립 수·길이는 크리에이터가 설명에 적은 값과 실제 재생 길이입니다. 적혀 있지 않은 값은 **미기재**로 남겼습니다.
 * `@justcreate_1`·`@srm.template` 55건의 클립 수·길이·사용 수는 CapCut 템플릿 페이지의 값이고, 길이는 페이지의 밀리초 값을 초 단위로 반올림해 저장했습니다(`durationSec`).
 * 카드 표지는 모두 4:5(600×750)로 맞췄습니다. 9:16 표지는 가운데를 잘라 쓰고, 16:9·1:1 표지는 같은 표지를 흐리게 깐 배경 위에 원본 프레임을 얹어 잘림 없이 보이게 했습니다.
-* 템플릿 이름이 같은 항목이 둘 이상 있습니다(예: REMEMBER 2026 · TRAVEL VLOG · GOODBYE 2026). 각각 다른 `template_id`의 별개 템플릿이며, 카드의 화면 비율 배지와 클립 수로 구분됩니다.
+* 이름이 완전히 같은 항목은 **GOODBYE 2026**(17컷·20.1초 / 17컷·19.7초)과 **TRAVEL VLOG**(58컷·24.9초 / 57컷·26.8초) 두 쌍입니다. 각각 다른 `template_id`의 별개 템플릿이고 표지 디자인도 달라, 같은 이름의 구 항목을 정리한 뒤에도 둘 다 남겼습니다. 그 밖에 `8P/17L/21L · REMEMBER 2026`처럼 앞에 크리에이터 목록 표기(1P~26L)가 붙은 항목은 이름이 겹치지 않습니다.
 * 개인정보를 다루지 않습니다. 계정·서버·추적 스크립트가 없습니다.
 
 ---

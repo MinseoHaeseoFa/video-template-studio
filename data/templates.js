@@ -6,6 +6,10 @@
    페이지에 들어가 구조화 데이터(templateDetail)에서 값을 읽었습니다. 확인하지 못한 값은 null 로 두고 화면에서 "미기재"로
    표시합니다. 추정값을 넣지 마세요.
 
+   수록 59건 = @justcreate_1 39건 + @srm.template CapCut 16건 + @srm.template 릴스 1건
+   (MINI VLOG) + 다른 크리에이터 3건. 2026-11-27 밤에 이름이 겹치던 인스타 릴스 7건을
+   정리해, 같은 이름의 CapCut 직결 항목(srmc-*)만 남겼습니다.
+
    필드
    - id            고유 id (영문 소문자·하이픈)
    - label         크리에이터 목록 표기 (예: "13P" 세로 13번째 · "26L" 가로 26번째)
@@ -40,34 +44,9 @@ window.VTS_SEED = {
   studio: {
     name: "Video Template Studio",
     nameKo: "영상 편집 템플릿 스튜디오",
-    note: "수록된 66건은 모두 2026-11-27에 원문 페이지를 직접 열어 제목·클립 수·길이를 확인한 공개 템플릿입니다. 그중 39건은 @justcreate_1이 lnk.bio에 공개한 CapCut 템플릿(PORTRAIT 13 · LANDSCAPE 26), 16건은 @srm.template의 CapCut 템플릿(가로 16:9)입니다."
+    note: "수록된 59건은 모두 2026-11-27에 원문 페이지를 직접 열어 제목·클립 수·길이를 확인한 공개 템플릿입니다. 그중 39건은 @justcreate_1이 lnk.bio에 공개한 CapCut 템플릿(PORTRAIT 13 · LANDSCAPE 26), 16건은 @srm.template의 CapCut 템플릿(가로 16:9)입니다."
   },
   templates: [
-    {
-      id: "srm-happy-birthday-baby",
-      title: "HAPPY BIRTHDAY BABY",
-      creator: { handle: "@srm.template", name: "SRM", platform: "instagram" },
-      purposes: ["celebration"],
-      tool: "capcut",
-      clipCount: 16,
-      durationSec: 24.2,
-      aspect: "9:16",
-      sourceUrl: "https://www.instagram.com/reel/DgNTGEXhFwN/",
-      capcutUrl: null,
-      dmKeyword: "TEMPLATE",
-      thumbnail: "assets/thumbs/birthday-baby.jpg",
-      summary: "함께한 순간을 모아 생일 영상으로 만드는 16컷 무료 CapCut 템플릿입니다. 크리에이터 설명 그대로 “Easy to Edit | Just Add Your Clips” — 컷만 채우면 완성됩니다.",
-      tips: [
-        "어린 시절부터 최근까지 시간순으로 16컷을 미리 골라 두면 컷 맞추기가 가장 쉽습니다.",
-        "얼굴이 크게 나온 사진을 앞쪽에 배치하면 세로 9:16 화면에서 훨씬 또렷하게 보입니다.",
-        "릴스 댓글에 TEMPLATE을 남기면 크리에이터가 CapCut 링크를 DM으로 보내줍니다."
-      ],
-      tags: ["#capcuttemplate", "#happybirthday", "#birthdayvideo", "#srmtemplate"],
-      stats: { label: "인스타 좋아요·댓글", value: "161 · 48" },
-      publishedAt: "2026-11-26",
-      verifiedAt: "2026-11-27",
-      origin: "seed"
-    },
     {
       id: "srm-mini-vlog",
       title: "MINI VLOG",
@@ -90,156 +69,6 @@ window.VTS_SEED = {
       tags: ["#minivlog", "#capcuttemplate", "#videography", "#srmtemplate"],
       stats: { label: "인스타 좋아요·댓글", value: "177 · 41" },
       publishedAt: "2026-11-25",
-      verifiedAt: "2026-11-27",
-      origin: "seed"
-    },
-    {
-      id: "srm-cinema-vlog",
-      title: "CINEMA VLOG",
-      creator: { handle: "@srm.template", name: "SRM", platform: "instagram" },
-      purposes: ["cinematic", "travel"],
-      tool: "capcut",
-      clipCount: 17,
-      durationSec: 19.9,
-      aspect: "9:16",
-      sourceUrl: "https://www.instagram.com/reel/DgFBXhXBbRM/",
-      capcutUrl: null,
-      dmKeyword: "TEMPLATE",
-      thumbnail: "assets/thumbs/cinema-vlog.jpg",
-      summary: "영화 예고편 같은 톤으로 여행·일상 장면을 묶는 17컷 시네마 브이로그 템플릿입니다. 자막과 검은 여백을 살린 구성이 특징입니다.",
-      tips: [
-        "노을·역광처럼 명암이 큰 장면을 넣으면 시네마 톤이 확실히 살아납니다.",
-        "컷마다 피사체를 화면 중앙에 두면 레터박스 여백과 겹치지 않습니다.",
-        "자막 문구는 짧게(10자 내외) 넣어야 세로 화면에서 잘 읽힙니다."
-      ],
-      tags: ["#capcuttemplate", "#cinematic", "#travelvlog", "#srmtemplate"],
-      stats: { label: "인스타 좋아요·댓글", value: "370 · 95" },
-      publishedAt: "2026-11-23",
-      verifiedAt: "2026-11-27",
-      origin: "seed"
-    },
-    {
-      id: "srm-daily-vlog",
-      title: "DAILY VLOG",
-      creator: { handle: "@srm.template", name: "SRM", platform: "instagram" },
-      purposes: ["daily"],
-      tool: "capcut",
-      clipCount: 17,
-      durationSec: 16.7,
-      aspect: "9:16",
-      sourceUrl: "https://www.instagram.com/reel/Df98X7yBLXS/",
-      capcutUrl: null,
-      dmKeyword: "TEMPLATE",
-      thumbnail: "assets/thumbs/daily-vlog.jpg",
-      summary: "평범한 하루의 장면들을 17컷으로 엮어 16초 남짓의 데일리 브이로그로 만드는 템플릿입니다. 컷 길이가 짧아 기록용으로 쓰기 좋습니다.",
-      tips: [
-        "아침·점심·저녁처럼 시간대별로 컷을 나누면 하루의 흐름이 보입니다.",
-        "같은 동작(커피 붓기, 걷기)을 여러 컷에 나눠 담으면 리듬이 생깁니다.",
-        "17컷 중 3~4컷은 풍경만 넣으면 영상이 답답하지 않습니다."
-      ],
-      tags: ["#dailyvlog", "#capcuttemplate", "#srmtemplate"],
-      stats: { label: "인스타 좋아요·댓글", value: "310 · 87" },
-      publishedAt: "2026-11-20",
-      verifiedAt: "2026-11-27",
-      origin: "seed"
-    },
-    {
-      id: "srm-birthday-cinematic",
-      title: "BIRTHDAY CINEMATIC",
-      creator: { handle: "@srm.template", name: "SRM", platform: "instagram" },
-      purposes: ["celebration", "cinematic"],
-      tool: "capcut",
-      clipCount: 22,
-      durationSec: 23.8,
-      aspect: "9:16",
-      sourceUrl: "https://www.instagram.com/reel/Df4vk56BLQV/",
-      capcutUrl: null,
-      dmKeyword: "TEMPLATE",
-      thumbnail: "assets/thumbs/birthday-cinematic.jpg",
-      summary: "생일을 영화 개봉처럼 연출하는 22컷 시네마틱 생일 템플릿입니다. 크리에이터 소개대로 “Celebrate your special day like a movie premiere”.",
-      tips: [
-        "22컷이 필요하니 생일 당일 촬영분과 지난 사진을 미리 반반으로 나눠 준비하세요.",
-        "촛불·케이크 클로즈업 컷을 중간에 두면 흐름이 살아납니다.",
-        "세로 9:16 기준이라 가로 사진은 미리 확대해 두는 편이 안전합니다."
-      ],
-      tags: ["#capcuttemplate", "#cinematic", "#birthday", "#srmtemplate"],
-      stats: { label: "인스타 좋아요·댓글", value: "279 · 136" },
-      publishedAt: "2026-11-18",
-      verifiedAt: "2026-11-27",
-      origin: "seed"
-    },
-    {
-      id: "srm-wedding-teaser",
-      title: "WEDDING TEASER",
-      creator: { handle: "@srm.template", name: "SRM", platform: "instagram" },
-      purposes: ["celebration", "cinematic"],
-      tool: "capcut",
-      clipCount: 11,
-      durationSec: 16.2,
-      aspect: "9:16",
-      sourceUrl: "https://www.instagram.com/reel/DfuIspQB-78/",
-      capcutUrl: null,
-      dmKeyword: "TEMPLATE",
-      thumbnail: "assets/thumbs/wedding-teaser.jpg",
-      summary: "결혼식·리마인드 촬영본을 11컷으로 압축해 16초 예고편으로 만드는 템플릿입니다. 컷 수가 적어 사진만으로도 구성할 수 있습니다.",
-      tips: [
-        "식전영상·예고편 용도라면 11컷 중 4컷을 신랑·신부 클로즈업으로 채우세요.",
-        "예식장 스크린에서도 보여줄 계획이면 세로 원본보다 가로 크롭 여유를 남겨 두세요.",
-        "마지막 컷은 두 사람이 함께 나온 장면으로 두면 마무리가 깔끔합니다."
-      ],
-      tags: ["#wedding", "#teaser", "#capcuttemplate", "#srmtemplate"],
-      stats: { label: "인스타 좋아요·댓글", value: "1.2천 · 453" },
-      publishedAt: "2026-11-14",
-      verifiedAt: "2026-11-27",
-      origin: "seed"
-    },
-    {
-      id: "srm-2026-recap",
-      title: "2026 RECAP",
-      creator: { handle: "@srm.template", name: "SRM", platform: "instagram" },
-      purposes: ["daily", "cinematic"],
-      tool: "capcut",
-      clipCount: 20,
-      durationSec: 22.8,
-      aspect: "9:16",
-      sourceUrl: "https://www.instagram.com/reel/Df7JEuahYp2/",
-      capcutUrl: null,
-      dmKeyword: "TEMPLATE",
-      thumbnail: "assets/thumbs/recap-2026.jpg",
-      summary: "한 해의 순간을 20컷으로 되짚는 연말 결산 템플릿입니다. “Look back on your year”라는 소개처럼 1월부터 12월까지 시간순 구성에 맞습니다.",
-      tips: [
-        "달마다 1~2컷씩 고르면 20컷이 자연스럽게 채워집니다.",
-        "계절이 바뀌는 컷(벚꽃 → 단풍 → 눈)을 넣으면 흐름이 한눈에 보입니다.",
-        "12월 말에 몰아 만들 때는 사진 앨범에서 ‘월별’로 먼저 정리해 두세요."
-      ],
-      tags: ["#2026", "#recap", "#capcuttemplate", "#srmtemplate"],
-      stats: { label: "인스타 좋아요·댓글", value: "1.3천 · 471" },
-      publishedAt: "2026-11-19",
-      verifiedAt: "2026-11-27",
-      origin: "seed"
-    },
-    {
-      id: "srm-thank-you-2026",
-      title: "THANK YOU 2026",
-      creator: { handle: "@srm.template", name: "SRM", platform: "instagram" },
-      purposes: ["daily", "cinematic"],
-      tool: "capcut",
-      clipCount: 18,
-      durationSec: 29.7,
-      aspect: "9:16",
-      sourceUrl: "https://www.instagram.com/reel/DfzM9KQSJG_/",
-      capcutUrl: null,
-      dmKeyword: "TEMPLATE",
-      thumbnail: "assets/thumbs/thank-you-2026.jpg",
-      summary: "한 해에 고마웠던 순간을 18컷으로 정리하는 연말 감사 템플릿입니다. 수록된 템플릿 중 가장 길어(29.7초) 여유 있는 마무리에 어울립니다.",
-      tips: [
-        "사람이 나온 컷을 뒤쪽에 몰아 두면 감사 인사처럼 읽힙니다.",
-        "30초 구성이므로 한 컷에 2초 이상 쓰이는 구간이 있습니다. 흔들린 컷은 빼세요.",
-        "연말 모임 전에 미리 만들어 두면 송년회에서 바로 보여줄 수 있습니다."
-      ],
-      tags: ["#2026", "#thankyou", "#capcuttemplate", "#srmtemplate"],
-      stats: { label: "인스타 좋아요·댓글", value: "3.9천 · 1.2천" },
-      publishedAt: "2026-11-16",
       verifiedAt: "2026-11-27",
       origin: "seed"
     },
@@ -1830,7 +1659,11 @@ window.VTS_SEED = {
     /* ---------- @srm.template · CapCut 템플릿 16건 (가로 16:9) ----------
        대표님이 준 template-detail 16개 주소를 2026-11-27 직접 열어 값이 있는
        페이지만 수록했습니다. 모두 가로 16:9 · 크리에이터 srm(CapCut 표기).
-       같은 이름의 인스타 릴스 항목이 이미 있는 건은 note에 그 사실을 적었습니다. */
+       이름이 겹치던 인스타 릴스 7건(2026 RECAP · HAPPY BIRTHDAY BABY · CINEMA VLOG ·
+       DAILY VLOG · BIRTHDAY CINEMATIC · THANK YOU 2026 · WEDDING TEASER)은 2026-11-27 밤에
+       목록에서 덜어 냈습니다. 아래 CapCut 항목만 남았습니다.
+       GOODBYE 2026(srmc-06·09)과 TRAVEL VLOG(srmc-12·13)는 이름은 같지만 template_id와
+       구성이 다른 별개 템플릿이라 둘 다 둡니다. */
     {
       id: "srmc-01",
       title: "2026 RECAP",
@@ -1864,7 +1697,6 @@ window.VTS_SEED = {
       stats: { label: "CapCut 반응", value: "사용 215회 · 좋아요 43개" },
       publishedAt: "2026-11-19",
       verifiedAt: "2026-11-27",
-      note: "카탈로그에 같은 이름의 인스타 릴스 항목이 따로 있습니다(9:16 · 20컷 · 22.8초). 이 항목은 CapCut 템플릿 페이지 값(16:9 · 53컷 · 22.8초)입니다.",
       origin: "seed"
     },
     {
@@ -1898,7 +1730,6 @@ window.VTS_SEED = {
       stats: { label: "CapCut 반응", value: "사용 42회 · 좋아요 10개" },
       publishedAt: "2026-11-26",
       verifiedAt: "2026-11-27",
-      note: "카탈로그에 같은 이름의 인스타 릴스 항목이 따로 있습니다(9:16 · 16컷 · 24.2초). 이 항목은 CapCut 템플릿 페이지 값(16:9 · 39컷 · 24.2초)입니다.",
       origin: "seed"
     },
     {
@@ -1932,7 +1763,6 @@ window.VTS_SEED = {
       stats: { label: "CapCut 반응", value: "사용 129회 · 좋아요 20개" },
       publishedAt: "2026-11-23",
       verifiedAt: "2026-11-27",
-      note: "카탈로그에 같은 이름의 인스타 릴스 항목이 따로 있습니다(9:16 · 17컷 · 19.9초). 이 항목은 CapCut 템플릿 페이지 값(16:9 · 43컷 · 19.8초)입니다.",
       origin: "seed"
     },
     {
@@ -1967,7 +1797,6 @@ window.VTS_SEED = {
       stats: { label: "CapCut 반응", value: "사용 209회 · 좋아요 45개" },
       publishedAt: "2026-11-20",
       verifiedAt: "2026-11-27",
-      note: "카탈로그에 같은 이름의 인스타 릴스 항목이 따로 있습니다(9:16 · 17컷 · 16.7초). 이 항목은 CapCut 템플릿 페이지 값(16:9 · 58컷 · 16.7초)입니다.",
       origin: "seed"
     },
     {
@@ -2002,7 +1831,6 @@ window.VTS_SEED = {
       stats: { label: "CapCut 반응", value: "사용 347회 · 좋아요 38개" },
       publishedAt: "2026-11-18",
       verifiedAt: "2026-11-27",
-      note: "카탈로그에 같은 이름의 인스타 릴스 항목이 따로 있습니다(9:16 · 22컷 · 23.8초). 이 항목은 CapCut 템플릿 페이지 값(16:9 · 53컷 · 23.8초)입니다.",
       origin: "seed"
     },
     {
@@ -2072,7 +1900,6 @@ window.VTS_SEED = {
       stats: { label: "CapCut 반응", value: "사용 792회 · 좋아요 391개" },
       publishedAt: "2026-11-16",
       verifiedAt: "2026-11-27",
-      note: "카탈로그에 같은 이름의 인스타 릴스 항목이 따로 있습니다(9:16 · 18컷 · 29.7초). 이 항목은 CapCut 템플릿 페이지 값(16:9 · 18컷 · 29.6초)입니다.",
       origin: "seed"
     },
     {
@@ -2106,7 +1933,6 @@ window.VTS_SEED = {
       stats: { label: "CapCut 반응", value: "사용 2,118회 · 좋아요 288개" },
       publishedAt: "2026-11-14",
       verifiedAt: "2026-11-27",
-      note: "카탈로그에 같은 이름의 인스타 릴스 항목이 따로 있습니다(9:16 · 11컷 · 16.2초). 이 항목은 CapCut 템플릿 페이지 값(16:9 · 31컷 · 16.2초)입니다.",
       origin: "seed"
     },
     {
