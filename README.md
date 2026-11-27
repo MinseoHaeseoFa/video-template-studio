@@ -59,7 +59,7 @@
 
 * 두 카드 모두 템플릿 한 건이 아니라 **사이트·채널을 가리키는 허브 카드**입니다. 용도·화면 비율·클립 수 필터에 끼어들지 않도록 `purposes: []`, `clipCount: null`, `durationSec: null`, `aspect: null`로 두고, `pinned: true` + `pinOrder`(1·2)로 목록 맨 앞 두 자리에 고정했습니다. 필터를 걸면 허브 카드는 목록에서 빠지고(템플릿만 남음), 필터를 풀면 다시 1·2번으로 돌아옵니다.
 * 원문 주소는 로그인하지 않은 브라우저에서 열면 CapCut 첫 화면(`/ko-kr/`)으로 넘어갑니다(2026-11-28 확인). 그래서 카드 표지는 같은 날 CapCut **공식 템플릿 페이지**(`https://www.capcut.com/ko-kr/template`)를 열어 캡처했습니다. 상세 모달에도 이 사실을 적어 두었습니다.
-* **rasooliarts**는 인스타그램 `@rasooliarts`(Hussain Rasooli · 인증 배지)의 **릴스 탭**입니다. 대표님 요청 주소 `https://www.instagram.com/rasooliarts/reels/` 그대로 열리고, 원문 바로가기 버튼 문구도 `rasooliarts 릴스 열기`입니다. 소개는 `Capcut Tutorial`, 확인 당시 규모는 팔로워 26.2만 · 게시물 402였습니다. 표지는 2026-11-28에 이 페이지를 직접 열어 캡처한 화면에서 프로필과 릴스 5컷 타임라인을 잘라 4:5(600×750)로 만든 것입니다(가공 스크립트 `qa/make_rasooli_thumb.py`).
+* **rasooliarts**는 인스타그램 `@rasooliarts`(Hussain Rasooli · 인증 배지)의 **릴스 탭**입니다. 대표님 요청 주소 `https://www.instagram.com/rasooliarts/reels/` 그대로 열리고, 원문 바로가기 버튼 문구도 `rasooliarts 릴스 열기`입니다. 소개는 `Capcut Tutorial`, 확인 당시 규모는 팔로워 26.2만 · 게시물 402였습니다. 표지는 2026-11-28에 이 페이지를 직접 열어 캡처한 화면을 4:5(600×750)로 가공한 것입니다 — 위 띠는 릴스 화면(카드 좌상단 CapCut·허브 배지가 앉는 자리), 가운데는 프로필(아바타·이름·게시물/팔로워/팔로우·소개·바이오 링크·하이라이트), 아래는 릴스 5컷 타임라인(가공 스크립트 `qa/make_rasooli_thumb.py`).
 * 카드 표기 — 1번: 배지 `CapCut` + `공식`, 표시 `템플릿 허브` · `로그인 후 열림`, 태그 `공식 사이트`, 푸터 `capcut.com`. 2번: 배지 `CapCut` + `허브`, 표시 `릴스 허브` · `CapCut 튜토리얼`, 태그 `인스타 릴스` · `튜토리얼`, 푸터 `instagram.com`.
 
 
@@ -369,7 +369,7 @@ TRAVEL VLOG = 58컷·24.9초(7700822053296885012) / 57컷·26.8초(7697512273450
 | 모바일 | 카드 61건, 2열 그리드, 첫 두 장이 1·2번, 상세 모달 본문 351/351px |
 | 크리에이터 수 | 7 (`@CapCut`·`@rasooliarts` 포함) |
 
-2번 카드 표지는 2026-11-28에 원문 페이지를 직접 열어 캐처한 화면에서 프로필과 릴스 5컷을 잘라 4:5(600×750)로 만든 것입니다 — 재생성은 `python3 qa/make_rasooli_thumb.py`(원본 `browser/rasooliarts-reels-2026-11-28-005421.png`).
+2번 카드 표지는 2026-11-28에 원문 페이지를 직접 열어 캡처한 화면을 4:5(600×750)로 가공한 것입니다 — 위 띠(릴스 화면·배지 자리) + 프로필 + 릴스 5컷 타임라인. 재생성은 `python3 qa/make_rasooli_thumb.py`(원본 `browser/rasooliarts-reels-2026-11-28-005421.png`).
 
 ---
 
