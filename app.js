@@ -182,6 +182,7 @@
     if (state.query) {
       var hay = [
         t.title, t.label || "", t.capcutTitle || "", t.aspect || "",
+        t.kicker || "", (t.cardTags || []).join(" "), (t.hubPills || []).join(" "),
         (t.creator && t.creator.handle) || "", (t.creator && t.creator.name) || "",
         (t.summary || ""), (t.tags || []).join(" "), toolLabel(t.tool),
         (t.purposes || []).map(purposeLabel).join(" ")
@@ -207,9 +208,15 @@
       if (pa !== pb) return String(pb).localeCompare(String(pa));
       return byTitle(a, b);
     });
-    /* 허브·공식 사이트 카드는 목록 맨 앞에 고정합니다. */
+    /* 허브·공식 사이트 카드는 목록 맨 앞에 고정합니다. 허브끼리는 pinOrder 순서. */
     var pinned = arr.filter(function (t) { return t.pinned; });
     var rest = arr.filter(function (t) { return !t.pinned; });
+    pinned.sort(function (a, b) {
+      var oa = typeof a.pinOrder === "number" ? a.pinOrder : 99;
+      var ob = typeof b.pinOrder === "number" ? b.pinOrder : 99;
+      if (oa !== ob) return oa - ob;
+      return String(a.title).localeCompare(String(b.title), "ko");
+    });
     return pinned.concat(rest);
   }
 
@@ -279,26 +286,31 @@
   function cardHtml(t) {
     var isFav = favs.indexOf(t.id) !== -1;
     var isHub = t.kind === "hub";
+    var hubPills = (t.hubPills && t.hubPills.length) ? t.hubPills : ["템플릿 허브", "로그인 후 열림"];
     var clips = isHub
-      ? '<span class="pill">템플릿 허브</span>'
+      ? '<span class="pill">' + esc(hubPills[0]) + '</span>'
       : (t.clipCount === null || t.clipCount === undefined)
         ? '<span class="pill is-empty">클립 미기재</span>'
         : '<span class="pill">' + esc(t.clipCount) + "컷</span>";
     var dur = fmtDuration(t.durationSec);
     var durHtml = isHub
-      ? '<span class="pill is-empty">로그인 후 열림</span>'
+      ? (hubPills[1] ? '<span class="pill is-empty">' + esc(hubPills[1]) + "</span>" : "")
       : dur ? '<span class="pill">' + esc(dur) + "</span>" : '<span class="pill is-empty">길이 미기재</span>';
     var tags = (t.purposes || []).slice(0, 2).map(function (p) {
       return '<span class="tag">' + esc(purposeLabel(p)) + "</span>";
     }).join("");
-    if (isHub) tags = '<span class="tag tag-official">공식 사이트</span>' + tags;
+    if (isHub) {
+      tags = (t.cardTags && t.cardTags.length ? t.cardTags : ["공식 사이트"]).map(function (c) {
+        return '<span class="tag tag-official">' + esc(c) + "</span>";
+      }).join("") + tags;
+    }
     if (t.origin === "user") tags += '<span class="tag mine-badge">내 템플릿</span>';
 
     return '<article class="tpl' + (isHub ? " is-hub" : "") + '" data-id="' + esc(t.id) + '">' +
       '<div class="tpl-thumb">' +
         '<span class="badge-tool">' + esc(toolLabel(t.tool)) + "</span>" +
         (isHub
-          ? '<span class="badge-aspect badge-official">공식</span>'
+          ? '<span class="badge-aspect badge-official">' + esc(t.hubBadge || "공식") + "</span>"
           : (t.aspect ? '<span class="badge-aspect">' + esc(t.aspect) + "</span>" : "")) +
         '<button type="button" class="fav-btn" aria-pressed="' + (isFav ? "true" : "false") + '" data-fav="' + esc(t.id) + '" aria-label="' + (isFav ? "저장함에서 빼기" : "저장함에 담기") + '">' + heartSvg(isFav) + "</button>" +
         thumbHtml(t) +
@@ -311,7 +323,7 @@
         '<div class="tpl-tags">' + tags + "</div>" +
         '<div class="tpl-foot">' +
           "<span>" + esc(toolLabel(t.tool)) + "</span>" +
-          '<span class="tpl-date">' + esc(isHub ? "capcut.com" : (t.publishedAt ? t.publishedAt + " 게시" : "게시일 미기재")) + "</span>" +
+          '<span class="tpl-date">' + esc(isHub ? (t.footNote || "capcut.com") : (t.publishedAt ? t.publishedAt + " 게시" : "게시일 미기재")) + "</span>" +
         "</div>" +
       "</div></article>";
   }
@@ -425,12 +437,8 @@
 
     var isHub = t.kind === "hub";
     var facts = isHub
-      ? [
-          factHtml("성격", "CapCut 공식 템플릿 탐색기"),
-          factHtml("분류", "소셜 · 홀리데이 · 캘린더 · 기념일 · 레코드 · 이펙트 · 산업 · 비즈니스"),
-          factHtml("이용", "CapCut 계정 로그인 후 열림"),
-          factHtml("확인일", t.verifiedAt || null)
-        ].join("")
+      ? (t.hubFacts || []).map(function (f) { return factHtml(f.label, f.value); }).join("") +
+        factHtml("확인일", t.verifiedAt || null)
       : [
           factHtml("필요 클립", t.clipCount === null || t.clipCount === undefined ? null : t.clipCount + "컷"),
           factHtml("길이", dur),

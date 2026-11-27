@@ -6,12 +6,12 @@
    페이지에 들어가 구조화 데이터(templateDetail)에서 값을 읽었습니다. 확인하지 못한 값은 null 로 두고 화면에서 "미기재"로
    표시합니다. 추정값을 넣지 마세요.
 
-   수록 60건 = 맨 앞의 CapCut 공식 템플릿 탐색기 1건(허브 카드) + 템플릿 59건
-   (…@justcreate_1 39건 + @srm.template CapCut 16건 + @srm.template 릴스 1건
+   수록 61건 = 맨 앞의 허브 카드 2건(CapCut 공식 템플릿 탐색기 · rasooliarts 릴스 허브)
+   + 템플릿 59건(…@justcreate_1 39건 + @srm.template CapCut 16건 + @srm.template 릴스 1건
    (MINI VLOG) + 다른 크리에이터 3건). 2026-11-27 밤에 이름이 겹치던 인스타 릴스 7건을
    정리해, 같은 이름의 CapCut 직결 항목(srmc-*)만 남겼습니다.
-   2026-11-28에 맨 앞에 공식 CapCut 템플릿 탐색기 허브 카드를 넣었습니다
-   (kind: "hub" · pinned: true → 어떤 정렬에서도 목록 맨 앞에 고정).
+   2026-11-28에 허브 카드를 넣었습니다 — 1번 CapCut 공식 템플릿 탐색기, 2번 rasooliarts
+   (kind: "hub" · pinned: true · pinOrder: 1·2 → 어떤 정렬에서도 1·2번으로 맨 앞 고정).
 
    필드
    - id            고유 id (영문 소문자·하이픈)
@@ -42,16 +42,22 @@
    - origin        "seed"
    - kind          "hub" — 단일 템플릿이 아니라 사이트·허브를 가리키는 카드 (없으면 일반 템플릿)
    - pinned        true — 정렬과 상관없이 목록 맨 앞에 고정
+   - pinOrder      허브 카드끼리의 순서 (1, 2 …) · 없으면 뒤로
+   - hubPills      허브 카드 표지 위 표시 두 칸 (예: ["릴스 허브", "CapCut 튜토리얼"])
+   - hubBadge      허브 카드 표지 오른쪽 위 금색 배지 문구 (예: "공식" · "허브")
+   - cardTags      허브 카드에 다는 태그 (purposes를 비워 두므로 따로 적음)
+   - hubFacts      허브 카드 상세 모달의 사실 목록 [{ label, value }] · 확인일은 자동으로 붙음
+   - footNote      허브 카드 푸터 오른쪽 표기 (예: "capcut.com" · "instagram.com")
    - kicker        상세 모달 제목 위 작은 갈래 표기 · 없으면 purposes로 채움
    - openLabel     상세 모달의 원문 열기 버튼 문구 · 없으면 툴/플랫폼에 맞춰 자동
    ============================================================ */
 window.VTS_SEED = {
   schemaVersion: 1,
-  generatedAt: "2026-11-27",
+  generatedAt: "2026-11-28",
   studio: {
     name: "Video Template Studio",
     nameKo: "영상 편집 템플릿 스튜디오",
-    note: "맨 앞의 카드는 CapCut이 운영하는 공식 템플릿 탐색기(허브)입니다. 이어지는 59건은 모두 2026-11-27에 원문 페이지를 직접 열어 제목·클립 수·길이를 확인한 공개 템플릿으로, 그중 39건은 @justcreate_1이 lnk.bio에 공개한 CapCut 템플릿(PORTRAIT 13 · LANDSCAPE 26), 16건은 @srm.template의 CapCut 템플릿(가로 16:9)입니다."
+    note: "맨 앞의 두 카드는 템플릿 한 건이 아니라 허브입니다 — 1번은 CapCut이 운영하는 공식 템플릿 탐색기, 2번은 CapCut 튜토리얼만 올리는 @rasooliarts의 인스타 릴스 허브입니다. 이어지는 59건은 모두 2026-11-27에 원문 페이지를 직접 열어 제목·클립 수·길이를 확인한 공개 템플릿으로, 그중 39건은 @justcreate_1이 lnk.bio에 공개한 CapCut 템플릿(PORTRAIT 13 · LANDSCAPE 26), 16건은 @srm.template의 CapCut 템플릿(가로 16:9)입니다."
   },
   templates: [
     {
@@ -60,6 +66,16 @@ window.VTS_SEED = {
       kicker: "공식 사이트 · 템플릿 허브",
       kind: "hub",
       pinned: true,
+      pinOrder: 1,
+      hubBadge: "공식",
+      hubPills: ["템플릿 허브", "로그인 후 열림"],
+      cardTags: ["공식 사이트"],
+      footNote: "capcut.com",
+      hubFacts: [
+        { label: "성격", value: "CapCut 공식 템플릿 탐색기" },
+        { label: "분류", value: "소셜 · 홀리데이 · 캘린더 · 기념일 · 레코드 · 이펙트 · 산업 · 비즈니스" },
+        { label: "이용", value: "CapCut 계정 로그인 후 열림" }
+      ],
       openLabel: "CapCut 공식 템플릿 탐색기 열기",
       creator: { handle: "@CapCut", name: "CapCut", platform: "capcut" },
       purposes: [],
@@ -79,6 +95,46 @@ window.VTS_SEED = {
         "여기서 고른 템플릿은 이 카탈로그의 ‘내 템플릿’에 제목과 링크로 적어 두면 다음에 다시 찾지 않아도 됩니다."
       ],
       tags: ["#capcut", "#공식", "#templateexplorer", "#무료"],
+      stats: null,
+      publishedAt: null,
+      verifiedAt: "2026-11-28",
+      origin: "seed"
+    },
+    {
+      id: "rasooliarts-reels-hub",
+      title: "rasooliarts",
+      kicker: "인스타그램 릴스 · CapCut 튜토리얼 허브",
+      kind: "hub",
+      pinned: true,
+      pinOrder: 2,
+      hubBadge: "허브",
+      hubPills: ["릴스 허브", "CapCut 튜토리얼"],
+      cardTags: ["인스타 릴스", "튜토리얼"],
+      footNote: "instagram.com",
+      hubFacts: [
+        { label: "성격", value: "인스타그램 릴스 · CapCut 튜토리얼 허브" },
+        { label: "주요 채널", value: "인스타 릴스 · 바이오(WhatsApp · TikTok · Telegram) · 하이라이트 Template Links" },
+        { label: "규모", value: "팔로워 26.2만 · 게시물 402" }
+      ],
+      openLabel: "rasooliarts 릴스 열기",
+      creator: { handle: "@rasooliarts", name: "Hussain Rasooli", platform: "instagram" },
+      purposes: [],
+      tool: "capcut",
+      clipCount: null,
+      durationSec: null,
+      aspect: null,
+      sourceUrl: "https://www.instagram.com/rasooliarts/reels/",
+      capcutUrl: null,
+      dmKeyword: null,
+      thumbnail: "assets/thumbs/rasooliarts-reels.jpg",
+      note: "요청하신 주소 https://www.instagram.com/rasooliarts/reels/ 로 바로 열립니다. 카드 표지는 2026-11-28에 이 페이지를 직접 열어 캡처한 화면입니다(프로필과 릴스 5컷 타임라인).",
+      summary: "CapCut 튜토리얼만 올리는 Hussain Rasooli(@rasooliarts)의 인스타그램 릴스 허브입니다. 소개도 “Capcut Tutorial”로, 릴스마다 CapCut 편집 화면과 타임라인을 그대로 보여 주며 몇 클립으로 어떻게 만들었는지 따라가 볼 수 있습니다. 바이오에는 WhatsApp 채널·TikTok·Telegram이, 하이라이트에는 Template Links가 걸려 있어 템플릿을 받는 통로도 함께 확인할 수 있습니다.",
+      tips: [
+        "릴스의 편집 화면(타임라인·컷 수·조회수)을 먼저 보고, 내 클립 수와 비슷한 편을 골라 따라 하면 구조를 익히기 쉽습니다.",
+        "템플릿을 받을 때는 하이라이트 “Template Links”와 바이오의 TikTok·Telegram·WhatsApp 채널을 확인하세요. 인스타 DM 자동 응답 여부는 확인하지 않았습니다.",
+        "튜토리얼 화면을 따라 할 때는 같은 장면을 한 번 찍어 두고, 편집 화면과 내 화면을 나란히 두고 비교하면 속도 차이를 줄일 수 있습니다."
+      ],
+      tags: ["#rasooliarts", "#capcut", "#튜토리얼", "#인스타릴스"],
       stats: null,
       publishedAt: null,
       verifiedAt: "2026-11-28",

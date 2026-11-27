@@ -1,9 +1,9 @@
 # Video Template Studio · 영상 편집 템플릿 스튜디오
 
-인스타 릴스와 CapCut에서 **직접 열어 확인한** 영상 편집 템플릿 59건과 **CapCut 공식 템플릿 탐색기** 카드 1건, 모두 60건을 화면 비율(세로 9:16 · 가로 16:9)·용도·필요한 클립 수로 골라 보고,
+인스타 릴스와 CapCut에서 **직접 열어 확인한** 영상 편집 템플릿 59건과 **허브 카드 2건**(CapCut 공식 템플릿 탐색기 · rasooliarts 릴스 허브), 모두 61건을 화면 비율(세로 9:16 · 가로 16:9)·용도·필요한 클립 수로 골라 보고,
 촬영 팁과 DM 키워드까지 한 화면에서 확인하는 개인용 영상 편집 템플릿 카탈로그입니다.
 59건 중 39건은 **@justcreate_1**(`lnk.bio/justcreate`), 16건은 **@srm.template**의 CapCut 템플릿, 1건은 같은 크리에이터의 릴스, 나머지 3건은 다른 크리에이터의 CapCut 템플릿입니다.
-맨 앞 카드는 템플릿 한 건이 아니라 CapCut이 운영하는 공식 템플릿 사이트를 가리키는 **허브 카드**로, 어떤 정렬·필터에서도 목록 맨 앞에 고정됩니다.
+맨 앞 두 카드는 템플릿 한 건이 아니라 사이트·채널을 가리키는 **허브 카드**입니다 — 1번 CapCut이 운영하는 공식 템플릿 사이트, 2번 CapCut 튜토리얼만 올리는 **@rasooliarts**의 인스타그램 릴스 허브. 어떤 정렬·필터·검색·초기화에서도 1·2번 자리를 지킵니다.
 
 라이브: <https://video-template-studio-six.vercel.app/> · 쿠사리 빌리지 `창작 골목` 입주 사이트
 내가 발견한 템플릿은 폼으로 추가해 이 브라우저에 쌓아 둘 수 있고, JSON으로 PC↔휴대폰 사이를 옮길 수 있습니다.
@@ -48,17 +48,19 @@
 
 ---
 
-## 3. 수록 60건 (2026-11-27 · 28 직접 확인)
+## 3. 수록 61건 (2026-11-27 · 28 직접 확인)
 
-### 3-1. 맨 앞 — CapCut 공식 템플릿 탐색기 (2026-11-28 확인)
+### 3-1. 맨 앞 — 허브 카드 2건 (2026-11-28 확인)
 
 | # | 카드 | 원문 | 확인 |
 | --- | --- | --- | --- |
-| 0 | **CapCut 공식 템플릿 탐색기** (@CapCut) | <https://www.capcut.com/template-explorer?enter_from=page_header&from_page=work_space> | 2026-11-28 |
+| 1 | **CapCut 공식 템플릿 탐색기** (@CapCut) | <https://www.capcut.com/template-explorer?enter_from=page_header&from_page=work_space> | 2026-11-28 |
+| 2 | **rasooliarts** (@rasooliarts · Hussain Rasooli) | <https://www.instagram.com/rasooliarts/reels/> | 2026-11-28 |
 
-* 템플릿 한 건이 아니라 CapCut이 운영하는 **공식 템플릿 사이트를 가리키는 허브 카드**입니다. 용도·화면 비율·클립 수 필터에 끼어들지 않도록 `purposes: []`, `clipCount: null`, `durationSec: null`, `aspect: null`로 두고, `pinned: true`로 목록 맨 앞에 고정했습니다.
+* 두 카드 모두 템플릿 한 건이 아니라 **사이트·채널을 가리키는 허브 카드**입니다. 용도·화면 비율·클립 수 필터에 끼어들지 않도록 `purposes: []`, `clipCount: null`, `durationSec: null`, `aspect: null`로 두고, `pinned: true` + `pinOrder`(1·2)로 목록 맨 앞 두 자리에 고정했습니다. 필터를 걸면 허브 카드는 목록에서 빠지고(템플릿만 남음), 필터를 풀면 다시 1·2번으로 돌아옵니다.
 * 원문 주소는 로그인하지 않은 브라우저에서 열면 CapCut 첫 화면(`/ko-kr/`)으로 넘어갑니다(2026-11-28 확인). 그래서 카드 표지는 같은 날 CapCut **공식 템플릿 페이지**(`https://www.capcut.com/ko-kr/template`)를 열어 캡처했습니다. 상세 모달에도 이 사실을 적어 두었습니다.
-* 카드에는 **공식** 배지와 `공식 사이트` 태그, `템플릿 허브` · `로그인 후 열림` 표시를 달았습니다.
+* **rasooliarts**는 인스타그램 `@rasooliarts`(Hussain Rasooli · 인증 배지)의 **릴스 탭**입니다. 대표님 요청 주소 `https://www.instagram.com/rasooliarts/reels/` 그대로 열리고, 원문 바로가기 버튼 문구도 `rasooliarts 릴스 열기`입니다. 소개는 `Capcut Tutorial`, 확인 당시 규모는 팔로워 26.2만 · 게시물 402였습니다. 표지는 2026-11-28에 이 페이지를 직접 열어 캡처한 화면에서 프로필과 릴스 5컷 타임라인을 잘라 4:5(600×750)로 만든 것입니다(가공 스크립트 `qa/make_rasooli_thumb.py`).
+* 카드 표기 — 1번: 배지 `CapCut` + `공식`, 표시 `템플릿 허브` · `로그인 후 열림`, 태그 `공식 사이트`, 푸터 `capcut.com`. 2번: 배지 `CapCut` + `허브`, 표시 `릴스 허브` · `CapCut 튜토리얼`, 태그 `인스타 릴스` · `튜토리얼`, 푸터 `instagram.com`.
 
 
 표의 값은 원문 페이지에서 확인한 값입니다. 확인할 수 없는 값은 비워 두고 화면에서 **미기재**로 표시합니다.
@@ -197,6 +199,7 @@ GOODBYE 2026(6·9번)과 TRAVEL VLOG(12·13번)는 CapCut 안에서도 이름이
 | `tool` | `capcut` · `reels` · `vllo` · `other` |
 | `clipCount` / `durationSec` | 숫자 또는 `null`(모르면 비움 → 화면에 미기재) |
 | `thumbnail` | `https://…` 주소 또는 `assets/…` 경로. 없으면 클립 프리뷰 카드로 표시 |
+| `kind` · `pinned` · `pinOrder` | 허브 카드일 때만 — `"hub"`, `true`, 1·2 (목록 맨 앞 고정 순서) |
 
 ### 백업 파일 형식
 
@@ -228,8 +231,8 @@ video-template-studio/
 ├── index.html          화면 구조
 ├── style.css           디자인 토큰·레이아웃·다크 모드·반응형
 ├── app.js              필터·검색·정렬, 상세 모달, CRUD, JSON 백업
-├── data/templates.js   수록 데이터 60건 (window.VTS_SEED · 허브 카드 1 + 템플릿 59)
-├── assets/thumbs/      표지 이미지 60장 (4:5 카드용 600×750, 약 7~100KB)
+├── data/templates.js   수록 데이터 61건 (window.VTS_SEED · 허브 2 + 템플릿 59)
+├── assets/thumbs/      표지 이미지 61장 (4:5 카드용 600×750, 약 7~100KB)
 ├── assets/fonts/       Gowun 세리프 웹폰트 (한글 포함, OFL)
 ├── og-image.png        공유 카드 1200×630
 └── qa/                 Playwright 검증 스크립트·결과·스크린샷

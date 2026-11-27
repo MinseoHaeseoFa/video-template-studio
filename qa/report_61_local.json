@@ -1,0 +1,234 @@
+{
+ "url": "file:///workspace/downloads/video-template-studio/index.html",
+ "desktop": {
+  "cards": 61,
+  "statTotal": "61",
+  "heroCount": "61",
+  "resultCount": "수록 61건",
+  "statCreators": "7",
+  "heroLead": "맨 앞에는 CapCut 공식 템플릿 탐색기와 rasooliarts 릴스 허브를 두었고, 이어서 인스타 릴스와 CapCut에서 직접 열어 확인한 영상 편집 템플릿만 담았습니다. 화면 비율·용도·필요한 클립 수로 골라 보고, 촬영 팁과 DM 키워드까지 한 화면에서 확인하세요. 내가 발견한 템플릿은 직접 추가해 이 브라우저에 쌓아 둘 수 있습니다.",
+  "overflow": {
+   "sw": 1280,
+   "cw": 1280,
+   "diff": 0
+  },
+  "purposeChips": [
+   "전체 61",
+   "여행/브이로그 21",
+   "생일/기념일 3",
+   "시네마틱 36",
+   "일상/감성 34",
+   "릴스/쇼츠 전환 3"
+  ],
+  "aspectChips": [
+   "전체 61",
+   "세로 9:16 17",
+   "가로 16:9 41",
+   "정방형 1:1 1"
+  ],
+  "clipChips": [
+   "전체 61",
+   "소량 (1~5컷) 4",
+   "중량 (6~12컷) 3",
+   "다량 (13컷+) 52"
+  ],
+  "metaDescription": "CapCut 공식 템플릿 탐색기와 rasooliarts 릴스 허브 2건, 그리고 인스타 릴스·CapCut에서 직접 확인한 영상 편집 템플릿 59건, 모두 61건을 세로 9:16 / 가로 16:9 화면 비율과 용도·클립 수로 골라 보고, 내가 찾은 편집 템플릿을 직접 추가해 관리하는 개인용 영상 편집 템플릿 카탈로그.",
+  "firstIds": [
+   "official-capcut-explorer",
+   "rasooliarts-reels-hub",
+   "srmc-02",
+   "jc-13p"
+  ],
+  "hub1_card": {
+   "title": "CapCut 공식 템플릿 탐색기",
+   "creator": "@CapCut",
+   "pills": [
+    "템플릿 허브",
+    "로그인 후 열림"
+   ],
+   "badges": [
+    "CapCut",
+    "공식"
+   ],
+   "tags": [
+    "공식 사이트"
+   ],
+   "footTool": "CapCut",
+   "footDate": "capcut.com",
+   "className": "tpl is-hub",
+   "thumb": "file:///workspace/downloads/video-template-studio/assets/thumbs/capcut-official.jpg"
+  },
+  "hub2_card": {
+   "title": "rasooliarts",
+   "creator": "@rasooliarts",
+   "pills": [
+    "릴스 허브",
+    "CapCut 튜토리얼"
+   ],
+   "badges": [
+    "CapCut",
+    "허브"
+   ],
+   "tags": [
+    "인스타 릴스",
+    "튜토리얼"
+   ],
+   "footTool": "CapCut",
+   "footDate": "instagram.com",
+   "className": "tpl is-hub",
+   "thumb": "file:///workspace/downloads/video-template-studio/assets/thumbs/rasooliarts-reels.jpg"
+  },
+  "hub2_detail": {
+   "title": "rasooliarts",
+   "kicker": "인스타그램 릴스 · CapCut 튜토리얼 허브",
+   "creator": "@rasooliarts · CapCut",
+   "facts": [
+    "성격: 인스타그램 릴스 · CapCut 튜토리얼 허브",
+    "주요 채널: 인스타 릴스 · 바이오(WhatsApp/TikTok/Telegram) · 하이라이트 Template Links",
+    "규모: 팔로워 26.2만 · 게시물 402",
+    "확인일: 2026-11-28"
+   ],
+   "note": "요청하신 주소 https://www.instagram.com/rasooliarts/reels/ 로 바로 열립니다. 카드 표지는 2026-11-28에 이 페이지를 직접 열어 캡처한 화면입니다(프로필과 릴스 5컷 타임라인).",
+   "summary": "CapCut 튜토리얼만 올리는 Hussain Rasooli(@rasooliarts)의 인스타그램 릴스 허브입니다. 소개도 “Capcut Tutorial”로, 릴스마다 CapCut 편집 화면과 타임라인을 그대로 보여 주며 몇 클립으로 어떻게 만들었는지 따라가 볼 수 있습니다. 바이오에는 WhatsApp 채널·TikTok·Telegram이, 하이라이트에는 Template Links가 걸려 있어 템플릿을 받는 통로도 함께 확인할 수 있습니다.",
+   "tipsCount": 3,
+   "primaryText": "rasooliarts 릴스 열기",
+   "primaryHref": "https://www.instagram.com/rasooliarts/reels/",
+   "source": "출처 · https://www.instagram.com/rasooliarts/reels/",
+   "overflow": {
+    "sw": 1280,
+    "cw": 1280,
+    "diff": 0
+   }
+  },
+  "hub1_detail": {
+   "title": "CapCut 공식 템플릿 탐색기",
+   "kicker": "공식 사이트 · 템플릿 허브",
+   "creator": "@CapCut · CapCut",
+   "facts": [
+    "성격: CapCut 공식 템플릿 탐색기",
+    "분류: 소셜 · 홀리데이 · 캘린더 · 기념일 · 레코드 · 이펙트 · 산업 · 비즈니스",
+    "이용: CapCut 계정 로그인 후 열림",
+    "확인일: 2026-11-28"
+   ],
+   "note": "이 카드는 템플릿 한 건이 아니라 CapCut이 운영하는 공식 템플릿 사이트를 가리킵니다. 카드 표지는 2026-11-28에 CapCut 공식 템플릿 페이지(capcut.com/ko-kr/template)를 열어 캡처한 화면입니다. 원문 주소(template-explorer)는 로그인하지 않은 상태에서 열면 CapCut 첫 화면으로 넘어갑니다.",
+   "summary": "CapCut이 직접 운영하는 공식 템플릿 탐색기입니다. 템플릿을 소셜 · 홀리데이 · 캘린더 · 기념일 · 레코드 · 이펙트 · 산업 · 비즈니스로 나눠 보여 주고, 인기 템플릿과 크리에이터별 모음을 한 화면에서 훑을 수 있습니다. 마음에 드는 템플릿을 고르면 CapCut 편집 화면에서 바로 이어집니다.",
+   "tipsCount": 3,
+   "primaryText": "CapCut 공식 템플릿 탐색기 열기",
+   "primaryHref": "https://www.capcut.com/template-explorer?enter_from=page_header&from_page=work_space",
+   "source": "출처 · https://www.capcut.com/template-explorer?enter_from=page_header&from_page=work_space"
+  },
+  "purpose_celebration": 3,
+  "purpose_celebration_first": [
+   "srmc-02",
+   "srmc-05"
+  ],
+  "afterReset_cards": 61,
+  "afterReset_first": [
+   "official-capcut-explorer",
+   "rasooliarts-reels-hub",
+   "srmc-02",
+   "jc-13p"
+  ],
+  "aspect_916_cards": 17,
+  "aspect_916_has_hub": 0,
+  "search_hub_ids": [
+   "official-capcut-explorer",
+   "rasooliarts-reels-hub"
+  ],
+  "search_rasooliarts": [
+   "rasooliarts-reels-hub"
+  ],
+  "favOnly_ids": [
+   "rasooliarts-reels-hub"
+  ],
+  "theme": "dark",
+  "images": {
+   "total": 66,
+   "loaded": 66,
+   "broken": []
+  },
+  "thumbs": {
+   "count": 61,
+   "unique": 61
+  },
+  "overflowAfterScroll": {
+   "sw": 1280,
+   "cw": 1280,
+   "diff": 0
+  }
+ },
+ "mobile": {
+  "cards": 61,
+  "statTotal": "61",
+  "heroCount": "61",
+  "overflow": {
+   "sw": 390,
+   "cw": 390,
+   "diff": 0
+  },
+  "gridCols": 2,
+  "firstIds": [
+   "official-capcut-explorer",
+   "rasooliarts-reels-hub",
+   "srmc-02",
+   "jc-13p"
+  ],
+  "hub2_card": {
+   "title": "rasooliarts",
+   "creator": "@rasooliarts",
+   "pills": [
+    "릴스 허브",
+    "CapCut 튜토리얼"
+   ],
+   "badges": [
+    "CapCut",
+    "허브"
+   ],
+   "tags": [
+    "인스타 릴스",
+    "튜토리얼"
+   ],
+   "footTool": "CapCut",
+   "footDate": "instagram.com",
+   "className": "tpl is-hub",
+   "thumb": "file:///workspace/downloads/video-template-studio/assets/thumbs/rasooliarts-reels.jpg"
+  },
+  "images": {
+   "total": 65,
+   "loaded": 65,
+   "broken": []
+  },
+  "overflowAfterScroll": {
+   "sw": 390,
+   "cw": 390,
+   "diff": 0
+  },
+  "hub2_detail": {
+   "title": "rasooliarts",
+   "kicker": "인스타그램 릴스 · CapCut 튜토리얼 허브",
+   "creator": "@rasooliarts · CapCut",
+   "facts": [
+    "성격: 인스타그램 릴스 · CapCut 튜토리얼 허브",
+    "주요 채널: 인스타 릴스 · 바이오(WhatsApp/TikTok/Telegram) · 하이라이트 Template Links",
+    "규모: 팔로워 26.2만 · 게시물 402",
+    "확인일: 2026-11-28"
+   ],
+   "note": "요청하신 주소 https://www.instagram.com/rasooliarts/reels/ 로 바로 열립니다. 카드 표지는 2026-11-28에 이 페이지를 직접 열어 캡처한 화면입니다(프로필과 릴스 5컷 타임라인).",
+   "summary": "CapCut 튜토리얼만 올리는 Hussain Rasooli(@rasooliarts)의 인스타그램 릴스 허브입니다. 소개도 “Capcut Tutorial”로, 릴스마다 CapCut 편집 화면과 타임라인을 그대로 보여 주며 몇 클립으로 어떻게 만들었는지 따라가 볼 수 있습니다. 바이오에는 WhatsApp 채널·TikTok·Telegram이, 하이라이트에는 Template Links가 걸려 있어 템플릿을 받는 통로도 함께 확인할 수 있습니다.",
+   "tipsCount": 3,
+   "primaryText": "rasooliarts 릴스 열기",
+   "primaryHref": "https://www.instagram.com/rasooliarts/reels/",
+   "source": "출처 · https://www.instagram.com/rasooliarts/reels/"
+  },
+  "overflowWithDetail": {
+   "sw": 390,
+   "cw": 390,
+   "diff": 0
+  },
+  "detailModalBody": {
+   "sw": 351,
+   "cw": 351
+  }
+ },
+ "errors": []
+}
