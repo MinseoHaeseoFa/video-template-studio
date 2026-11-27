@@ -32,7 +32,7 @@ window.VTS_SEED = {
   generatedAt: "2026-11-27",
   studio: {
     name: "Video Template Studio",
-    nameKo: "영상 템플릿 스튜디오",
+    nameKo: "영상 편집 템플릿 스튜디오",
     note: "수록된 11건은 모두 2026-11-27에 원문 페이지를 직접 열어 제목·클립 수·길이를 확인한 공개 템플릿입니다."
   },
   templates: [
