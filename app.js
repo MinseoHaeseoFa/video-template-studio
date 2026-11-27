@@ -24,6 +24,8 @@
     { key: "vllo", label: "VLLO" },
     { key: "other", label: "기타" }
   ];
+  var ASPECT_ORDER = ["9:16", "16:9", "1:1"];
+  var ASPECT_LABEL = { "9:16": "세로 9:16", "16:9": "가로 16:9", "1:1": "정방형 1:1" };
   var CLIP_BUCKETS = [
     { key: "all", label: "전체", min: 0, max: Infinity },
     { key: "small", label: "소량 (1~5컷)", min: 1, max: 5 },
@@ -55,6 +57,7 @@
   var state = {
     purposes: "all",
     tool: "all",
+    aspect: "all",
     clip: "all",
     creator: "",
     query: "",
@@ -174,6 +177,7 @@
   function matches(t) {
     if (state.purposes !== "all" && (t.purposes || []).indexOf(state.purposes) === -1) return false;
     if (state.tool !== "all" && t.tool !== state.tool) return false;
+    if (state.aspect !== "all" && t.aspect !== state.aspect) return false;
     if (state.clip !== "all") {
       var bucket = clipBucketKey(t.clipCount === null || t.clipCount === undefined ? null : Number(t.clipCount));
       if (bucket !== state.clip) return false;
@@ -182,7 +186,8 @@
     if (state.favOnly && favs.indexOf(t.id) === -1) return false;
     if (state.query) {
       var hay = [
-        t.title, (t.creator && t.creator.handle) || "", (t.creator && t.creator.name) || "",
+        t.title, t.label || "", t.capcutTitle || "", t.aspect || "",
+        (t.creator && t.creator.handle) || "", (t.creator && t.creator.name) || "",
         (t.summary || ""), (t.tags || []).join(" "), toolLabel(t.tool),
         (t.purposes || []).map(purposeLabel).join(" ")
       ].join(" ").toLowerCase();
@@ -211,6 +216,13 @@
       case "long":
         arr.sort(function (a, b) { var x = val(a.durationSec), y = val(b.durationSec);
           if (x === null) return 1; if (y === null) return -1; if (x !== y) return y - x; return byTitle(a, b); });
+        break;
+      case "used":
+        arr.sort(function (a, b) {
+          var x = val(a.usageCount), y = val(b.usageCount);
+          if (x === null) return 1; if (y === null) return -1;
+          if (x !== y) return y - x; return byTitle(a, b);
+        });
         break;
       case "title":
         arr.sort(byTitle);
@@ -249,6 +261,16 @@
     $("#toolChips").innerHTML = TOOLS.map(function (t) {
       var n = t.key === "all" ? list.length : list.filter(function (x) { return x.tool === t.key; }).length;
       return chipHtml(t.key, t.label, state.tool === t.key, n, "data-tool");
+    }).join("");
+
+    var aspects = ASPECT_ORDER.filter(function (a) {
+      return list.some(function (t) { return t.aspect === a; });
+    });
+    $("#aspectChips").innerHTML = [{ key: "all", label: "전체" }].concat(aspects.map(function (a) {
+      return { key: a, label: ASPECT_LABEL[a] || a };
+    })).map(function (a) {
+      var n = a.key === "all" ? list.length : list.filter(function (t) { return t.aspect === a.key; }).length;
+      return chipHtml(a.key, a.label, state.aspect === a.key, n, "data-aspect");
     }).join("");
 
     $("#clipChips").innerHTML = CLIP_BUCKETS.map(function (b) {
@@ -318,6 +340,7 @@
     return '<article class="tpl" data-id="' + esc(t.id) + '">' +
       '<div class="tpl-thumb">' +
         '<span class="badge-tool">' + esc(toolLabel(t.tool)) + "</span>" +
+        (t.aspect ? '<span class="badge-aspect">' + esc(t.aspect) + "</span>" : "") +
         '<button type="button" class="fav-btn" aria-pressed="' + (isFav ? "true" : "false") + '" data-fav="' + esc(t.id) + '" aria-label="' + (isFav ? "저장함에서 빼기" : "저장함에 담기") + '">' + heartSvg(isFav) + "</button>" +
         thumbHtml(t) +
         '<div class="thumb-meta">' + clips + durHtml + "</div>" +
@@ -424,6 +447,13 @@
       esc(has ? value : (emptyText || "미기재")) + "</dd></div>";
   }
 
+  function altTitleHtml(t) {
+    if (!t.capcutTitle) return "";
+    var base = t.title.indexOf(" · ") !== -1 ? t.title.split(" · ").slice(1).join(" · ") : t.title;
+    if (String(t.capcutTitle).toLowerCase() === String(base).toLowerCase()) return "";
+    return '<p class="detail-alt">CapCut 페이지 표기 · ' + esc(t.capcutTitle) + "</p>";
+  }
+
   function openDetail(id) {
     var t = findTemplate(id);
     if (!t) return;
@@ -470,18 +500,21 @@
 
     $("#detailBody").innerHTML =
       '<div class="detail-grid">' +
-        '<div class="detail-visual">' + (thumb ? '<img src="' + esc(thumb) + '" alt="' + esc(t.title) + ' 표지">' : previewHtml(t)) + "</div>" +
+        '<div class="detail-visual"' + (thumb ? ' style="background-image:url(' + "'" + esc(thumb) + "'" + ')"' : "") + ">" +
+          (thumb ? '<img src="' + esc(thumb) + '" alt="' + esc(t.title) + ' 표지">' : previewHtml(t)) + "</div>" +
         '<div class="detail-main">' +
           '<div class="detail-top"><div class="detail-heading">' +
             '<p class="kicker">' + esc((t.purposes || []).map(purposeLabel).join(" · ") || "템플릿") + "</p>" +
             "<h2 id=\"detailTitle\">" + esc(t.title) + "</h2>" +
             '<p class="detail-creator"><b>' + esc((t.creator && t.creator.handle) || "크리에이터 미기재") + "</b> · " +
               esc(toolLabel(t.tool)) + "</p>" +
+            altTitleHtml(t) +
             (t.stats ? '<p class="detail-stats">' + esc(t.stats.label) + " " + esc(t.stats.value) + "</p>" : "") +
           "</div>" +
           '<button type="button" class="modal-close" data-close-detail aria-label="닫기">×</button></div>' +
           '<dl class="facts">' + facts + "</dl>" +
           (t.summary ? '<p class="detail-summary">' + esc(t.summary) + "</p>" : "") +
+          (t.note ? '<p class="detail-note">' + esc(t.note) + "</p>" : "") +
           (tips ? '<div class="detail-block"><h3>추천 촬영·편집 팁</h3><ul class="tips">' + tips + "</ul></div>" : "") +
           (dm ? '<div class="detail-block">' + dm + "</div>" : "") +
           (tags || purposes ? '<div class="detail-block detail-tags">' + tags + purposes + "</div>" : "") +
@@ -783,6 +816,12 @@
         renderFilters(); renderGrid(); settleScroll();
         return;
       }
+      el = ev.target.closest("[data-aspect]");
+      if (el) {
+        state.aspect = el.getAttribute("data-aspect");
+        renderFilters(); renderGrid(); settleScroll();
+        return;
+      }
 
       if (ev.target.closest("[data-open-form]")) { ev.preventDefault(); openForm(null); return; }
       if (ev.target.closest("[data-close-form]")) { ev.preventDefault(); closeForm(); return; }
@@ -833,7 +872,7 @@
     });
 
     function resetFilters() {
-      state.purposes = "all"; state.tool = "all"; state.clip = "all";
+      state.purposes = "all"; state.tool = "all"; state.aspect = "all"; state.clip = "all";
       state.creator = ""; state.query = ""; state.favOnly = false; state.sort = "verified";
       renderFilters(); renderGrid(); settleScroll();
       toast("필터를 초기화했습니다.");

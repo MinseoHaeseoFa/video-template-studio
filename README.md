@@ -1,7 +1,8 @@
 # Video Template Studio · 영상 편집 템플릿 스튜디오
 
-인스타 릴스와 CapCut에서 **직접 열어 확인한** 영상 편집 템플릿 11건을 용도·편집 툴·필요한 클립 수로 골라 보고,
+인스타 릴스와 CapCut에서 **직접 열어 확인한** 영상 편집 템플릿 66건을 화면 비율(세로 9:16 · 가로 16:9)·용도·편집 툴·필요한 클립 수로 골라 보고,
 촬영 팁과 DM 키워드까지 한 화면에서 확인하는 개인용 영상 편집 템플릿 카탈로그입니다.
+66건 중 39건은 **@justcreate_1**(`lnk.bio/justcreate`), 16건은 **@srm.template**의 CapCut 템플릿입니다.
 
 라이브: <https://video-template-studio-six.vercel.app/> · 쿠사리 빌리지 `창작 골목` 입주 사이트
 내가 발견한 템플릿은 폼으로 추가해 이 브라우저에 쌓아 둘 수 있고, JSON으로 PC↔휴대폰 사이를 옮길 수 있습니다.
@@ -26,8 +27,8 @@
 ## 2. 화면 구성
 
 1. **히어로** — 수록 건수·크리에이터 수·툴 수 요약, 키워드 검색, 필름 스트립(실제 표지 4컷)
-2. **카탈로그** — 용도/분위기 탭, 편집 툴, 클립 수 칩, 크리에이터·정렬, 저장함만 보기
-   - 카드마다 실제 표지 이미지, 편집 툴 배지, 필요 클립 수(또는 **미기재**), 길이, 용도 태그, 게시일
+2. **카탈로그** — 용도/분위기 탭, 편집 툴, **화면 비율(세로 9:16 · 가로 16:9 · 정방형 1:1)**, 클립 수 칩, 크리에이터·정렬(확인일 최신 / **사용 많은 순** / 클립·길이·이름), 저장함만 보기
+   - 카드마다 실제 표지 이미지, 편집 툴 배지, **화면 비율 배지**, 필요 클립 수(또는 **미기재**), 길이, 용도 태그, 게시일
    - 필터·정렬·검색을 바꾸면 목록 상단으로 스크롤이 돌아갑니다
 3. **내 템플릿** — 추가 / 수정 / 삭제(2단계 확인), JSON 내보내기 / 가져오기
 4. **수록 기준** — 이 카탈로그가 지키는 규칙 4가지
@@ -46,7 +47,7 @@
 
 ---
 
-## 3. 수록 템플릿 11건 (2026-11-27 직접 확인)
+## 3. 수록 템플릿 66건 (2026-11-27 직접 확인)
 
 표의 값은 원문 페이지에서 확인한 값입니다. 확인할 수 없는 값은 비워 두고 화면에서 **미기재**로 표시합니다.
 길이는 릴스 플레이어에서 측정한 재생 길이(초)이며, CapCut 항목(9~11번)은 템플릿 페이지에 표시된 클립 수·길이를 그대로 옮겼습니다.
@@ -68,6 +69,84 @@
 * 1~8번의 DM 키워드는 모두 `TEMPLATE`입니다(원문 안내 문구 그대로).
 * 9~11번은 CapCut 템플릿 페이지가 원문이므로 **CapCut 템플릿 링크 열기** 버튼이 그 주소로 연결됩니다.
 * 반응 수(좋아요·댓글 / CapCut 사용 수)는 확인 시점 값이며 상세 모달에만 표시합니다.
+
+### 3-2. @justcreate_1 — 세로 13건(P) + 가로 26건(L) = 39건
+
+`https://lnk.bio/justcreate`에 공개된 링크를 따라 각 CapCut 템플릿 페이지에 들어가,
+페이지의 구조화 데이터(`templateDetail`)에서 제목·클립 수·길이·화면 비율·사용 수를 직접 읽었습니다.
+제목은 크리에이터가 lnk.bio에 적은 표기(1P~26L)를 그대로 쓰고, CapCut 페이지 표기가 다르면 상세 화면에 함께 적었습니다.
+
+* **21L**은 lnk.bio 목록에 LANDSCAPE로 올라와 있지만 CapCut 페이지의 실제 화면 비율이 **1:1**입니다. 화면에는 실제 값(정방형 1:1)으로 넣고 상세에 그 사실을 적었습니다.
+* 8P(9:16) · 17L(16:9) · 21L(1:1)은 같은 디자인(‘remember 2026’, 55컷 · 28.8초)을 비율만 바꿔 올린 별도 템플릿입니다. 13P·24L도 같은 디자인(39컷 · 32.3초)의 세로/가로판입니다.
+
+| # | 템플릿 (크리에이터 표기) | 클립 | 길이 | 비율 | CapCut 사용 | 링크 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1P · Live Your Life | 48 | 25.5초 | 9:16 | 76,574 | [CapCut](https://www.capcut.com/template-detail/live-your-life/7681912857948196117) |
+| 2 | 2P · CINEMATIC VLOG | 15 | 20.2초 | 9:16 | 1,757 | [CapCut](https://www.capcut.com/template-detail/cinematic/7687247875251686676) |
+| 3 | 3P · CINEMATIC VLOG | 15 | 14.3초 | 9:16 | 2,262 | [CapCut](https://www.capcut.com/template-detail/cinematic-vlogs/7691698195751013653) |
+| 4 | 4P · DON’T BE DUMB | 17 | 19.3초 | 9:16 | 2,941 | [CapCut](https://www.capcut.com/template-detail/Cinematic/7690231014047927572) |
+| 5 | 5P · CINEMATIC TRAVEL | 56 | 13.5초 | 9:16 | 1,682 | [CapCut](https://www.capcut.com/template-detail/cinematic-travel/7690934400439143701) |
+| 6 | 6P · DAILY VLOGS | 27 | 19.3초 | 9:16 | 36,664 | [CapCut](https://www.capcut.com/template-detail/daily-vlogs/7659423371842571541) |
+| 7 | 7P · MOMENTS OF 2026 | 43 | 23.4초 | 9:16 | 175 | [CapCut](https://www.capcut.com/template-detail/moments-of-2026/7698741099472440596) |
+| 8 | 8P · REMEMBER 2026 | 55 | 28.8초 | 9:16 | 732 | [CapCut](https://www.capcut.com/template-detail/remember-2026/7708422831066877191) |
+| 9 | 9P · CINEMATIC VLOG | 26 | 18.6초 | 9:16 | 230 | [CapCut](https://www.capcut.com/template-detail/daily-vlo/7708733956962782472) |
+| 10 | 10P · 2026 MOMENTS | 37 | 17.6초 | 9:16 | 608 | [CapCut](https://www.capcut.com/template-detail/2026-Recap/7708351024825781512) |
+| 11 | 11P · 2026 RECAP | 45 | 36.4초 | 9:16 | 2,497 | [CapCut](https://www.capcut.com/template-detail/the-end-2026/7710218135261023496) |
+| 12 | 12P · 2026 TRAVEL RECAP | 34 | 22.8초 | 9:16 | 58 | [CapCut](https://www.capcut.com/template-detail/2026-recap/7709815610972196104) |
+| 13 | 13P · TRAINING SEASON X 2026 | 39 | 32.3초 | 9:16 | 39 | [CapCut](https://www.capcut.com/template-detail/2026-x-Training-S/7712094361672060178) |
+| 14 | 1L · Training Season | 11 | 28.6초 | 16:9 | 460 | [CapCut](https://www.capcut.com/template-detail/training-season/7679773639637470484) |
+| 15 | 2L · A DAY OUT | 25 | 17.4초 | 16:9 | 3,181 | [CapCut](https://www.capcut.com/template-detail/a-day-out/7682383458009926932) |
+| 16 | 3L · CINEMATIC VLOG | 44 | 23.6초 | 16:9 | 2,255 | [CapCut](https://www.capcut.com/template-detail/cinematic-vlog/7682763437209947412) |
+| 17 | 4L · Sawadika x We on Go | 22 | 35초 | 16:9 | 987 | [CapCut](https://www.capcut.com/template-detail/sawadika-x-we-on-go/7686098914008648980) |
+| 18 | 5L · CINEMATIC TRAVEL | 57 | 13.5초 | 16:9 | 9,668 | [CapCut](https://www.capcut.com/template-detail/cinematic-travel/7690596631296642310) |
+| 19 | 6L · CINEMATIC | 21 | 27.3초 | 16:9 | 980 | [CapCut](https://www.capcut.com/template-detail/cinematic/7687955852153621780) |
+| 20 | 7L · DON’T BE DUMB | 17 | 19.3초 | 16:9 | 1,237 | [CapCut](https://www.capcut.com/template-detail/Cinematic/7689810550443773205) |
+| 21 | 8L · A DAY OUT | 19 | 21.6초 | 16:9 | 1,481 | [CapCut](https://www.capcut.com/template-detail/A-Day-Out/7686535307214294292) |
+| 22 | 9L · VIVA LA VIDA | 29 | 23.3초 | 16:9 | 1,987 | [CapCut](https://www.capcut.com/template-detail/viva-la-vida/7677650582634630421) |
+| 23 | 10L · WELCOME TO LOCATION | 24 | 35.9초 | 16:9 | 757 | [CapCut](https://www.capcut.com/template-detail/Cinematic-Vlo/7683531494198955284) |
+| 24 | 11L · Cinematic | 29 | 42.7초 | 16:9 | 2,671 | [CapCut](https://www.capcut.com/template-detail/cinema-vlo/7671979500380491028) |
+| 25 | 12L · EVERY MOMENT | 47 | 93.6초 | 16:9 | 14,240 | [CapCut](https://www.capcut.com/template-detail/every-moment-recap/7640540600768417044) |
+| 26 | 13L · CINEMATIC VLOG | 15 | 12.6초 | 16:9 | 1,193 | [CapCut](https://www.capcut.com/template-detail/cinematic-vlog/7598261438435822853) |
+| 27 | 14L · COMING SOON | 8 | 23초 | 16:9 | 1,667 | [CapCut](https://www.capcut.com/template-detail/Coming-soon/7612627585247235381) |
+| 28 | 15L · LIVE YOUR LIFE | 44 | 12.9초 | 16:9 | 307 | [CapCut](https://www.capcut.com/template-detail/Live-your-life/7629328629012434197) |
+| 29 | 16L · SHORT CINEMA | 12 | 25.8초 | 16:9 | 60,067 | [CapCut](https://www.capcut.com/template-detail/short-cinema/7663458132630228244) |
+| 30 | 17L · REMEMBER 2026 | 55 | 28.8초 | 16:9 | 23,205 | [CapCut](https://www.capcut.com/template-detail/remember-2026/7698345196467146004) |
+| 31 | 18L · CINEMATIC LA | 16 | 30.3초 | 16:9 | 122 | [CapCut](https://www.capcut.com/template-detail/cinematic/7702027742707060020) |
+| 32 | 19L · the end 2026 | 57 | 31.4초 | 16:9 | 1,484 | [CapCut](https://www.capcut.com/template-detail/the-end-2026/7695035076773498133) |
+| 33 | 20L · 2026 RECAP | 78 | 36.4초 | 16:9 | 436 | [CapCut](https://www.capcut.com/template-detail/2026-recap/7708664023604120850) |
+| 34 | 21L · REMEMBER 2026 | 55 | 28.8초 | 1:1 | 667 | [CapCut](https://www.capcut.com/template-detail/remember-2026/7705021327484128533) |
+| 35 | 22L · 2026 MOMENTS | 50 | 18.4초 | 16:9 | 275 | [CapCut](https://www.capcut.com/template-detail/2026moments/7710855562572877074) |
+| 36 | 23L · 2026 MOMENTS | 32 | 31.4초 | 16:9 | 148 | [CapCut](https://www.capcut.com/template-detail/2026-moments/7710642470580866322) |
+| 37 | 24L · 2026 x Training season | 39 | 32.3초 | 16:9 | 1,053 | [CapCut](https://www.capcut.com/template-detail/2026-x-season/7711678965575879943) |
+| 38 | 25L · 2026 IS | 34 | 22.2초 | 16:9 | 37 | [CapCut](https://www.capcut.com/template-detail/2026-is/7712112988639038728) |
+| 39 | 26L · THE END OF 2026 | 30 | 31.1초 | 16:9 | 113 | [CapCut](https://www.capcut.com/template-detail/the-end-of-2026/7708246142642916615) |
+
+### 3-3. @srm.template — CapCut 템플릿 16건 (모두 가로 16:9)
+
+대표님이 주신 `template-detail` 주소 16개를 직접 열어 값이 있는 페이지만 수록했습니다(16개 모두 정상).
+이미 수록된 11건과 `template_id`가 겹치는 건은 없습니다.
+다만 2026 RECAP · HAPPY BIRTHDAY BABY · CINEMA VLOG · DAILY VLOG · BIRTHDAY CINEMATIC · THANK YOU 2026 · WEDDING TEASER
+7건은 **이름이 같은 인스타 릴스 항목(9:16)이 이미 수록되어 있습니다.** 둘은 화면 비율·클립 수가 달라 별도 항목으로 두고,
+CapCut 쪽 상세 화면에 “같은 이름의 인스타 릴스 항목이 따로 있습니다”라는 안내를 넣었습니다(예: HAPPY BIRTHDAY BABY는 릴스 16컷 · CapCut 39컷).
+
+| # | 템플릿 (CapCut 표기) | 클립 | 길이 | 비율 | CapCut 사용 | 링크 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2026 RECAP | 53 | 22.8초 | 16:9 | 215 | [CapCut](https://www.capcut.com/template-detail/2026-RECAP/7709862587952827669) |
+| 2 | HAPPY BIRTHDAY BABY | 39 | 24.2초 | 16:9 | 42 | [CapCut](https://www.capcut.com/template-detail/HAPPY-BIRTHDAY-BABY/7712480303746387221) |
+| 3 | CINEMA VLOG | 43 | 19.8초 | 16:9 | 129 | [CapCut](https://www.capcut.com/template-detail/CINEMA-VLOG/7711287059822136577) |
+| 4 | DAILY VLOG | 58 | 16.7초 | 16:9 | 209 | [CapCut](https://www.capcut.com/template-detail/DAILY-VLOG/7710263438764805397) |
+| 5 | BIRTHDAY CINEMATIC | 53 | 23.8초 | 16:9 | 347 | [CapCut](https://www.capcut.com/template-detail/BIRTHDAY-CINEMATIC/7709516209988914453) |
+| 6 | GOODBYE 2026 | 17 | 20.1초 | 16:9 | 101 | [CapCut](https://www.capcut.com/template-detail/GOODBYE-2026/7709133538150436102) |
+| 7 | THANK YOU 2026 | 18 | 29.6초 | 16:9 | 792 | [CapCut](https://www.capcut.com/template-detail/THANK-YOU-2026/7708717651635375412) |
+| 8 | WEDDING TEASER | 31 | 16.2초 | 16:9 | 2,118 | [CapCut](https://www.capcut.com/template-detail/WEDDING-TEASER/7707982285311659284) |
+| 9 | GOODBYE 2026 | 17 | 19.7초 | 16:9 | 147 | [CapCut](https://www.capcut.com/template-detail/GOODBYE-2026/7707644769098337557) |
+| 10 | CINEMATIC VLOG | 56 | 26.4초 | 16:9 | 666 | [CapCut](https://www.capcut.com/template-detail/CINEMATIC-VLOG/7704704485154622741) |
+| 11 | NEW CHAPTER 2027 | 1 | 14.2초 | 16:9 | 205 | [CapCut](https://www.capcut.com/template-detail/NEW-CHAPTER-2027/7701244335483817237) |
+| 12 | TRAVEL VLOG | 58 | 24.9초 | 16:9 | 226 | [CapCut](https://www.capcut.com/template-detail/TRAVEL-VLOG/7700822053296885012) |
+| 13 | TRAVEL VLOG | 57 | 26.8초 | 16:9 | 863 | [CapCut](https://www.capcut.com/template-detail/TRAVEL-VLOG/7697512273450978581) |
+| 14 | REMEMBER 2026 | 71 | 27초 | 16:9 | 381 | [CapCut](https://www.capcut.com/template-detail/REMEMBER-2026/7697255752221904180) |
+| 15 | 100 MOMENTS OF 2026 | 110 | 34.4초 | 16:9 | 289 | [CapCut](https://www.capcut.com/template-detail/100-MOMENTS-OF-2026/7697157166003670292) |
+| 16 | MY 2026 MOVIE | 43 | 23.5초 | 16:9 | 456 | [CapCut](https://www.capcut.com/template-detail/MY-2026-MOVIE/7695427416310730005) |
 
 ### 편집 툴 필터가 CapCut 하나인 이유
 
@@ -142,8 +221,8 @@ video-template-studio/
 ├── index.html          화면 구조
 ├── style.css           디자인 토큰·레이아웃·다크 모드·반응형
 ├── app.js              필터·검색·정렬, 상세 모달, CRUD, JSON 백업
-├── data/templates.js   수록 데이터 11건 (window.VTS_SEED)
-├── assets/thumbs/      원문 표지 이미지 11장 (540×960, 약 20~140KB)
+├── data/templates.js   수록 데이터 66건 (window.VTS_SEED)
+├── assets/thumbs/      원문 표지 이미지 66장 (4:5 카드용 600×750, 약 7~100KB)
 ├── assets/fonts/       Gowun 세리프 웹폰트 (한글 포함, OFL)
 ├── og-image.png        공유 카드 1200×630
 └── qa/                 Playwright 검증 스크립트·결과·스크린샷
@@ -157,6 +236,8 @@ video-template-studio/
 ## 6. Playwright 실측 검증 (2026-11-27)
 
 데스크톱 1280×800 / 모바일 390×844에서 실제 클릭·입력으로 확인했습니다. 결과 원본은 `qa/report.json`(저장소 포함), 화면 캡처는 작업 폴더의 `qa/*.png`에 있습니다.
+
+### 6-1. 1차 — 11건 기준 (2026-11-27 오전)
 
 | 항목 | 결과 |
 | --- | --- |
@@ -182,6 +263,29 @@ video-template-studio/
 
 검증 스크립트: `qa/run_qa.py` (실행: `python3 qa/run_qa.py`)
 
+### 6-2. 2차 — 66건 · 세로/가로 필터 추가 후 (2026-11-27 밤)
+
+`@justcreate_1` 39건 + `@srm.template` 16건을 넣고 화면 비율 필터를 붙인 뒤 같은 조건으로 다시 돌린 결과입니다.
+
+| 항목 | 결과 |
+| --- | --- |
+| 콘솔 에러 · 페이지 예외 | **0건** (데스크톱·모바일) |
+| 수록 카드 렌더 | **66건** (히어로·통계 카운터도 66) |
+| 크리에이터 수 | 5 — `@justcreate_1` 39 · `@srm.template` 24(인스타 릴스 8 + CapCut 16) · `@Po` 1 · `@AS Templates _AR_` 1 · `@An Way` 1 |
+| 화면 비율 칩 | 전체 66 · 세로 9:16 **24** · 가로 16:9 **41** · 정방형 1:1 **1** |
+| 화면 비율 필터 | 9:16 → 24건(배지 전부 9:16) · 16:9 → 41건 · 1:1 → 1건(21L · REMEMBER 2026) |
+| 크리에이터 `@justcreate_1` | 39건 / `@justcreate_1` + 세로 9:16 = 13건 |
+| 정렬 `사용 많은 순` | 1P(Live Your Life, 76,574) → 16L(Short Cinema, 60,067) → 6P(Daily Vlogs, 36,664) |
+| 상세 모달 (13P) | 제목·`CapCut 반응 사용 39회 · 좋아요 10개`·팁 3개·원문 링크 `template-detail/2026-x-Training-S/7712094361672060178` |
+| 상세 모달 (21L) | 화면 비율 1:1 + “목록엔 LANDSCAPE, 실제는 1:1” 안내 표시 |
+| 상세 모달 (srmc-02) | 39컷 · 24초 · 16:9 + “같은 이름의 인스타 릴스 항목(9:16 · 16컷 · 24.2초)” 안내 |
+| 이미지 로드 | **70/70** (`naturalWidth > 0`, PC·모바일 모두, 깨진 이미지 0) |
+| 가로 넘침 | 데스크톱 1280/1280px · 모바일 390/390px(필터·상세 모달 열린 상태 포함) → **0px** |
+| 모바일 그리드 | 2열, 상세 모달 본문 351px(화면 390px 안) |
+| 다크 모드 | `data-theme="dark"` 적용 |
+
+검증 스크립트: `qa/run_qa_justcreate.py` — 캡처는 `qa/JC_PC1280_*.png` · `qa/JC_MOBILE390_*.png`.
+
 ---
 
 ## 7. 알아 둘 것
@@ -191,6 +295,9 @@ video-template-studio/
 * **템플릿 파일은 담겨 있지 않습니다.** 사용은 원문 안내(댓글 키워드 → DM 링크, CapCut 페이지의 ‘이 템플릿 사용’)를 따릅니다.
 * CapCut 표지 이미지 주소는 서명이 붙은 CDN 주소라 시간이 지나면 열리지 않을 수 있습니다. 그래서 표지는 내려받아 저장했습니다.
 * 인스타 릴스의 클립 수·길이는 크리에이터가 설명에 적은 값과 실제 재생 길이입니다. 적혀 있지 않은 값은 **미기재**로 남겼습니다.
+* `@justcreate_1`·`@srm.template` 55건의 클립 수·길이·사용 수는 CapCut 템플릿 페이지의 값이고, 길이는 페이지의 밀리초 값을 초 단위로 반올림해 저장했습니다(`durationSec`).
+* 카드 표지는 모두 4:5(600×750)로 맞췄습니다. 9:16 표지는 가운데를 잘라 쓰고, 16:9·1:1 표지는 같은 표지를 흐리게 깐 배경 위에 원본 프레임을 얹어 잘림 없이 보이게 했습니다.
+* 템플릿 이름이 같은 항목이 둘 이상 있습니다(예: REMEMBER 2026 · TRAVEL VLOG · GOODBYE 2026). 각각 다른 `template_id`의 별개 템플릿이며, 카드의 화면 비율 배지와 클립 수로 구분됩니다.
 * 개인정보를 다루지 않습니다. 계정·서버·추적 스크립트가 없습니다.
 
 ---
