@@ -697,6 +697,7 @@ html[data-theme="dark"] .ico-moon { display: block; }
   .detail-visual img { object-position: top center; }
   .filter-row { flex-direction: column; gap: 7px; }
   .filter-label { width: auto; padding-top: 0; }
+  .filter-row-sub { align-items: flex-start; }
   .filter-row-sub .switch { margin-left: 0; }
 }
 
@@ -717,8 +718,9 @@ html[data-theme="dark"] .ico-moon { display: block; }
   .controls { padding: 13px 13px 11px; border-radius: 15px; }
   .chips { gap: 6px; }
   .chip { padding: 6px 11px; font-size: 13px; }
-  .filter-row-sub .field { width: calc(50% - 7px); }
+  .filter-row-sub .field { width: 100%; }
   .filter-row-sub .field select { width: 100%; }
+  .filter-row-sub .btn { margin-left: 0; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .tpl-body { padding: 10px 11px 11px; }
   .tpl-title { font-size: 14.5px; }
